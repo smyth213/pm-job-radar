@@ -1,6 +1,7 @@
 """Pulls PM jobs from public job-board APIs, scores them against your profile,
 and writes docs/jobs.json for the dashboard."""
-import datetime as dt, html, json, pathlib, re, requests, yaml
+import datetime as dt, html, json, os, pathlib, re, requests, yaml
+from urllib.parse import urlencode
 
 ROOT = pathlib.Path(__file__).parent
 CFG = yaml.safe_load((ROOT / "config.yaml").read_text())
@@ -15,7 +16,7 @@ def get(url):
         r.raise_for_status()
         return r.json()
     except Exception as e:
-        print("skip", url, "->", str(e)[:80])
+        print("skip", url.split("?")[0], "->", str(e)[:80])
         FAILED.append(url.split("//")[1].split("?")[0][:70])
 
 def clean(t):
@@ -68,6 +69,33 @@ def weworkremotely():
                       it.findtext("link") or "", it.findtext("description"), "")
     except Exception as e:
         print("skip", u, "->", str(e)[:80]); FAILED.append(u.split("//")[1][:70])
+
+def muse():
+    """The Muse: official public API. Filtering by level here is a real seniority filter."""
+    params = [("category", "Product Management"), ("category", "Product"), ("level", "Entry Level"),
+              ("level", "Mid Level"), ("location", "Philadelphia, PA"), ("location", "Flexible / Remote")]
+    for page in range(1, 6):
+        d = get("https://www.themuse.com/api/public/jobs?" + urlencode(params + [("page", page)])) or {}
+        for j in d.get("results", []):
+            yield job("muse", (j.get("company") or {}).get("name", ""), j["id"], j["name"],
+                      ", ".join(l["name"] for l in j.get("locations", [])),
+                      (j.get("refs") or {}).get("landing_page", ""), j.get("contents"),
+                      (j.get("publication_date") or "")[:10])
+        if page >= d.get("page_count", 0): break
+
+def adzuna():
+    """Adzuna aggregates listings from many boards. Optional: needs free ADZUNA_APP_ID / ADZUNA_APP_KEY."""
+    aid, key = os.environ.get("ADZUNA_APP_ID"), os.environ.get("ADZUNA_APP_KEY")
+    if not (aid and key): return
+    for what, where in [("product manager", "philadelphia"), ("product manager remote", "")]:
+        for page in (1, 2, 3):
+            q = {"app_id": aid, "app_key": key, "results_per_page": 50, "what": what, "sort_by": "date"}
+            if where: q.update(where=where, distance=50)
+            d = get(f"https://api.adzuna.com/v1/api/jobs/us/search/{page}?" + urlencode(q)) or {}
+            for j in d.get("results", []):
+                yield job("adzuna", (j.get("company") or {}).get("display_name", ""), j["id"], j["title"],
+                          (j.get("location") or {}).get("display_name", ""), j["redirect_url"],
+                          j.get("description"), (j.get("created") or "")[:10])
 
 PM = re.compile(r"product (manager|owner|lead)|\bpm\b", re.I)
 NOT_PM = re.compile(r"marketing|designer|engineer|analyst|data scientist|sales", re.I)
@@ -149,7 +177,14 @@ def main():
     for slug in CFG["companies"]["greenhouse"]: raw += list(greenhouse(slug))
     for slug in CFG["companies"]["lever"]: raw += list(lever(slug))
     for slug in CFG["companies"]["ashby"]: raw += list(ashby(slug))
-    raw += list(remotive()) + list(remoteok()) + list(weworkremotely())
+    raw += list(remotive()) + list(remoteok()) + list(weworkremotely()) + list(muse()) + list(adzuna())
+    raw.sort(key=lambda x: -len(x["description"]))
+    uniq, twin = [], set()
+    for j in raw:
+        t = (j["company"].lower(), j["title"].lower())
+        if j["company"] and t in twin: continue
+        twin.add(t); uniq.append(j)
+    raw = uniq
     jobs, seen, full = [], set(), {}
     for j in raw:
         if j["key"] in seen or not PM.search(j["title"]) or NOT_PM.search(j["title"]): continue
