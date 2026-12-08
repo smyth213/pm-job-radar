@@ -1,0 +1,19 @@
+name: Daily job scrape
+on:
+  schedule: [{cron: "0 11 * * *"}]   # ~6-7am Philadelphia
+  push: {paths: ["config.yaml"]}
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python scraper.py
+      - run: |
+          git config user.name "job-radar"; git config user.email "bot@users.noreply.github.com"
+          git add docs/jobs.json data/descriptions.json && (git diff --cached --quiet || git commit -m "Daily update") && git push

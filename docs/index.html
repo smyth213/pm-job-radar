@@ -1,0 +1,49 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>PM job radar</title>
+<style>
+:root{--bg:#f3f5f7;--surf:#fff;--ink:#1b2430;--mute:#5c6876;--line:#d9dee4;--acc:#0b5d6b;--hi:#0b5d6b;--mid:#6b7c8c;--new:#b4541a}
+@media(prefers-color-scheme:dark){:root{--bg:#12171d;--surf:#1a2129;--ink:#e6eaee;--mute:#95a1ae;--line:#2b343e;--acc:#5ec1d1;--hi:#5ec1d1;--mid:#8392a1;--new:#e8985f}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Source Sans 3",system-ui,sans-serif}
+header,main{max-width:880px;margin:0 auto;padding:0 20px}header{padding-top:32px}
+h1{font:700 28px/1.2 Georgia,serif;margin:0}.sub{color:var(--mute);margin:4px 0 20px}
+.bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:12px 0;border-block:1px solid var(--line);margin-bottom:8px}
+input[type=search],select{font:inherit;padding:6px 10px;border:1px solid var(--line);border-radius:6px;background:var(--surf);color:var(--ink)}
+input[type=search]{flex:1;min-width:160px}label{color:var(--mute);font-size:14px;display:flex;gap:6px;align-items:center}
+.job{display:grid;grid-template-columns:76px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.score{font:700 34px/1 Georgia,serif;color:var(--hi);text-align:right}.score small{font-size:16px}.score.mid{color:var(--mid)}
+h2{font-size:18px;margin:0}h2 a{color:var(--ink);text-decoration:none}h2 a:hover,h2 a:focus-visible{color:var(--acc);text-decoration:underline}
+.meta{color:var(--mute);font-size:14px}.new{color:var(--new);font-weight:600;font-size:13px}
+.why{margin:6px 0 0;font-size:14px}.flag{color:var(--new)}.cp{margin-top:8px;font:inherit;font-size:13px;padding:3px 10px;border:1px solid var(--line);border-radius:6px;background:none;color:var(--acc);cursor:pointer}.empty{padding:40px 0;color:var(--mute)}
+@media(max-width:520px){.job{grid-template-columns:56px 1fr;gap:10px}.score{font-size:26px}}
+</style></head><body>
+<header><h1>PM job radar</h1><p class="sub" id="sub">Loading…</p>
+<div class="bar"><input type="search" id="q" placeholder="Filter by title, company, keyword" aria-label="Filter jobs">
+<label>Min fit <select id="min"><option value="0">any</option><option value="40">40%</option><option value="55" selected>55%</option><option value="70">70%</option></select></label>
+<label><input type="checkbox" id="newonly"> New today</label><label><input type="checkbox" id="showdone"> Show applied/hidden</label></div></header>
+<main id="list"></main>
+<script>
+let D=[];const $=id=>document.getElementById(id);
+let ST={};try{ST=JSON.parse(localStorage.getItem("jr")||"{}")}catch(e){}
+const mark=(k,v)=>{ST[k]=v;try{localStorage.setItem("jr",JSON.stringify(ST))}catch(e){}render()};
+function el(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
+function render(){
+  const q=$("q").value.toLowerCase(),m=+$("min").value,n=$("newonly").checked,t=D.updated;
+  const sd=$("showdone").checked;const rows=D.jobs.filter(j=>(sd||!ST[j.key])&&j.score>=m&&(!n||j.first_seen===t)&&(j.title+j.company+j.description+j.location).toLowerCase().includes(q));
+  const L=$("list");L.replaceChildren();
+  if(!rows.length){L.append(el("p","empty","No jobs match. Lower the minimum fit or clear the filter."));return}
+  rows.forEach(j=>{
+    const r=el("article","job"),s=el("div","score"+(j.score<70?" mid":""),j.score);s.append(el("small","","%"));
+    const b=el("div"),h=el("h2"),a=el("a","",j.title);a.href=j.url;a.target="_blank";a.rel="noopener";h.append(a);
+    if(j.first_seen===t)h.append(" ",el("span","new","New"));
+    b.append(h,el("div","meta",`${j.company} · ${j.location||"Location not listed"}${j.posted?" · posted "+j.posted:""}`));
+    if(j.why.length)b.append(el("p","why",j.why.join(" · ")));
+    if(j.flags.length)b.append(el("p","why flag",j.flags.join(" · ")));
+    const c=el("button","cp","Copy tailor command");c.onclick=()=>{navigator.clipboard.writeText(`python tailor.py --key "${j.key}"`);c.textContent="Copied"};
+    const ap=el("button","cp","Mark applied");ap.onclick=()=>mark(j.key,"applied");
+    const hd=el("button","cp","Hide");hd.onclick=()=>mark(j.key,"hidden");
+    b.append(c," ",ap," ",hd);if(ST[j.key])h.append(" ",el("span","meta","("+ST[j.key]+")"));r.append(s,b);L.append(r)});
+}
+fetch("jobs.json").then(r=>r.json()).then(d=>{D=d;$("sub").textContent=`${d.count} remote or Philly-area PM roles, updated ${d.updated}`;render();if(d.failed&&d.failed.length){const f=el("p","meta","Note: "+d.failed.length+" job sources did not respond today (check slugs in config.yaml): "+d.failed.slice(0,6).join(", "));document.body.append(f);f.style.cssText="max-width:880px;margin:24px auto;padding:0 20px"}})
+.catch(()=>$("sub").textContent="Could not load jobs.json. Run scraper.py first.");
+["q","min","newonly","showdone"].forEach(i=>$(i).addEventListener("input",render));
+</script></body></html>

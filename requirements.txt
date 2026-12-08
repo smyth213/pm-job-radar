@@ -1,0 +1,4 @@
+requests
+pyyaml
+anthropic
+python-docx

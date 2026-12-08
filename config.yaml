@@ -1,0 +1,54 @@
+# Edit freely. Company slugs that 404 are skipped silently, so add/remove as you like.
+# Slug = the part after the board host, e.g. boards.greenhouse.io/<slug>, jobs.lever.co/<slug>, jobs.ashbyby.com/<slug>
+companies:
+  greenhouse: [anthropic, oscar, headspace, sword-health, tempus, zocdoc, carta, duolingo, flatiron, ro, color, spring-health]
+  lever: [spotify, whoop, mindbloom]
+  ashby: [openai, notion, ramp, linear, abridge, hippocratic-ai]
+
+# Weighted skills pulled from your resume. Matched in the job description.
+skills:
+  user research: 3
+  usability: 2
+  user personas: 2
+  roadmap: 3
+  prioritization: 2
+  onboarding: 3
+  activation: 2
+  retention: 2
+  engagement: 2
+  a/b test: 2
+  experimentation: 2
+  llm: 3
+  generative ai: 3
+  api: 1
+  ai/ml: 2
+  prompt: 1
+  amplitude: 2
+  pendo: 3
+  tableau: 1
+  jira: 1
+  figma: 1
+  cross-functional: 2
+  go-to-market: 1
+  analytics: 2
+  customization: 1
+  accessibility: 3
+  mobile: 1
+  ios: 2
+  0-to-1: 2
+  zero to one: 2
+
+# Domain bonuses (best single match counts, plus a small bonus for a second)
+domains:
+  health: {weight: 25, words: [healthcare, health tech, digital health, patient, clinical, clinician, telehealth, therapy, rehabilitation, speech, caregiver, medical]}
+  ai: {weight: 22, words: [llm, generative ai, large language model, ai-powered, machine learning, ai product, copilot]}
+  accessibility: {weight: 25, words: [accessibility, assistive, aac, disability, communication disorder]}
+  consumer: {weight: 18, words: [consumer, b2c, mobile app, ios app, subscription, direct-to-consumer]}
+
+location:
+  hybrid_ok: [philadelphia, king of prussia, conshohocken, wilmington, princeton, camden, pa, nj, new jersey, pennsylvania]
+
+seniority:
+  target: [associate product manager, product manager, senior product manager, product owner]
+  too_senior: [director, vp, vice president, head of, principal, staff, group product, chief]
+  max_years_ok: 5   # you have ~2 yrs PM + clinical/training background
