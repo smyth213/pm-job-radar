@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-08",
- "count": 19,
+ "count": 18,
  "failed": [
   "boards-api.greenhouse.io/v1/boards/spring-health/jobs",
   "api.ashbyhq.com/posting-api/job-board/hippocratic-ai",
@@ -92,28 +92,6 @@
    "flags": [
     "Asks 7+ yrs experience",
     "Highly competitive employer; usually hires senior PMs"
-   ],
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "key": "greenhouse:oscar:8400965",
-   "source": "greenhouse",
-   "company": "oscar",
-   "title": "Staff Product Manager, Virtual Care",
-   "location": "Boston, Massachusetts, United States",
-   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8400965",
-   "description": "Hi, we're Oscar. We're hiring a Staff Product Manager, Virtual Care to join our Product team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. &nbsp; About the role: ",
-   "posted": "2026-12-01",
-   "score": 45,
-   "why": [
-    "Skills: user research, roadmap, prioritization",
-    "Domain: health, consumer",
-    "Remote"
-   ],
-   "flags": [
-    "Senior-level title (too high for ~2 yrs PM)",
-    "Asks 7+ yrs experience"
    ],
    "first_seen": "2026-12-08",
    "last_seen": "2026-12-08"
