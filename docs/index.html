@@ -43,7 +43,7 @@ function render(){
     const hd=el("button","cp","Hide");hd.onclick=()=>mark(j.key,"hidden");
     b.append(c," ",ap," ",hd);if(ST[j.key])h.append(" ",el("span","meta","("+ST[j.key]+")"));r.append(s,b);L.append(r)});
 }
-fetch("jobs.json").then(r=>r.json()).then(d=>{D=d;$("sub").textContent=`${d.count} remote or Philly-area PM roles, updated ${d.updated}`;render();if(d.failed&&d.failed.length){const f=el("p","meta","Note: "+d.failed.length+" job sources did not respond today (check slugs in config.yaml): "+d.failed.slice(0,6).join(", "));document.body.append(f);f.style.cssText="max-width:880px;margin:24px auto;padding:0 20px"}})
+fetch("jobs.json").then(r=>r.json()).then(d=>{D=d;$("sub").textContent=`${d.count} remote or Philly-area PM roles, updated ${d.updated}`;render();if(d.failed&&d.failed.length){const f=el("p","meta","Note: "+d.failed.length+" job sources did not respond today (check slugs in config.yaml): "+d.failed.map(u=>u.split("/")[3]||u).join(", "));document.body.append(f);f.style.cssText="max-width:880px;margin:24px auto;padding:0 20px"}})
 .catch(()=>$("sub").textContent="Could not load jobs.json. Run scraper.py first.");
 ["q","min","newonly","showdone"].forEach(i=>$(i).addEventListener("input",render));
 </script></body></html>
