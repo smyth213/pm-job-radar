@@ -51,6 +51,24 @@ def remotive():
                   "Remote " + (j.get("candidate_required_location") or ""), j["url"],
                   j.get("description"), (j.get("publication_date") or "")[:10])
 
+def remoteok():
+    for j in (get("https://remoteok.com/api") or [])[1:]:
+        if j.get("position"):
+            yield job("remoteok", j.get("company", ""), j["id"], j["position"], "Remote " + (j.get("location") or ""),
+                      j.get("url", ""), j.get("description"), (j.get("date") or "")[:10])
+
+def weworkremotely():
+    import xml.etree.ElementTree as ET
+    u = "https://weworkremotely.com/categories/remote-product-jobs.rss"
+    try:
+        r = requests.get(u, headers=UA, timeout=25); r.raise_for_status()
+        for it in ET.fromstring(r.content).iter("item"):
+            co, _, title = (it.findtext("title") or "").partition(": ")
+            yield job("wwr", co, it.findtext("guid") or title, title, "Remote " + (it.findtext("region") or ""),
+                      it.findtext("link") or "", it.findtext("description"), "")
+    except Exception as e:
+        print("skip", u, "->", str(e)[:80]); FAILED.append(u.split("//")[1][:70])
+
 PM = re.compile(r"product (manager|owner|lead)|\bpm\b", re.I)
 NOT_PM = re.compile(r"marketing|designer|engineer|analyst|data scientist|sales", re.I)
 NON_US = re.compile(r"\b(emea|europe|uk|united kingdom|india|latam|apac|canada only|germany|france|brazil|australia)\b", re.I)
@@ -75,7 +93,8 @@ SENIOR = re.compile(r"\b(senior|sr\.?|lead|staff|principal|director|vp|vice pres
 ENTRY = re.compile(r"\b(associate|junior|apm|entry|product manager,? i|product manager i\b|product manager ii\b)\b", re.I)
 
 def score(j):
-    text = (j["title"] + " " + j["description"]).lower()
+    body = re.sub(r"[^.]*\b(equal opportunity|reasonable accommodation|accommodation|affirmative action|privacy policy|disabilit\w+)\b[^.]*\.", " ", j["description"], flags=re.I)
+    text = (j["title"] + " " + body).lower()
     title = j["title"]
     why, flags, cap = [], [], 99
     # Title / level (25)
@@ -108,6 +127,12 @@ def score(j):
     lp, lw = location_fit(j)
     if lw: why.append(lw)
     total = pts + sk_pts + dom + lp
+    if j["company"].lower() in [c.lower() for c in CFG["seniority"].get("stretch_companies", [])]:
+        total -= 12; cap = min(cap, 70); flags.append("Highly competitive employer; usually hires senior PMs")
+    sp = sum(1 for ph in CFG["seniority"].get("senior_phrases", []) if ph in text)
+    if sp:
+        total -= min(12, 4 * sp)
+        if sp >= 2: flags.append("Senior-sounding language")
     return max(0, min(cap, round(total))), why, flags, lp > 0
 
 def write_dashboard(payload):
@@ -124,7 +149,7 @@ def main():
     for slug in CFG["companies"]["greenhouse"]: raw += list(greenhouse(slug))
     for slug in CFG["companies"]["lever"]: raw += list(lever(slug))
     for slug in CFG["companies"]["ashby"]: raw += list(ashby(slug))
-    raw += list(remotive())
+    raw += list(remotive()) + list(remoteok()) + list(weworkremotely())
     jobs, seen, full = [], set(), {}
     for j in raw:
         if j["key"] in seen or not PM.search(j["title"]) or NOT_PM.search(j["title"]): continue
