@@ -70,6 +70,29 @@ def weworkremotely():
     except Exception as e:
         print("skip", u, "->", str(e)[:80]); FAILED.append(u.split("//")[1][:70])
 
+def google_jobs():
+    """Google for Jobs (which collects LinkedIn, Indeed, Glassdoor, ZipRecruiter...) via SerpApi.
+    Needs SERPAPI_KEY. Free plan = 250 searches/month; each page = 1 search (~10 jobs)."""
+    key = os.environ.get("SERPAPI_KEY")
+    if not key: return
+    for q in CFG.get("google_queries", []):
+        token = None
+        for _ in range(q.get("pages", 1)):
+            params = {"engine": "google_jobs", "q": q["q"], "hl": "en", "api_key": key,
+                      "location": q.get("location", "United States")}
+            if q.get("remote"): params["ltype"] = 1
+            if token: params["next_page_token"] = token
+            d = get("https://serpapi.com/search.json?" + urlencode(params)) or {}
+            for j in d.get("jobs_results", []):
+                ext, loc = j.get("detected_extensions") or {}, j.get("location", "")
+                if ext.get("work_from_home") or "anywhere" in loc.lower(): loc += " Remote"
+                link = ((j.get("apply_options") or [{}])[0]).get("link") or j.get("share_link", "")
+                co, ti = j.get("company_name", ""), j.get("title", "")
+                yield job("google", co, re.sub(r"\W+", "", (co + ti).lower())[:60], ti, loc, link,
+                          j.get("description"), ext.get("posted_at", ""))
+            token = (d.get("serpapi_pagination") or {}).get("next_page_token")
+            if not token: break
+
 def muse():
     """The Muse: official public API. Filtering by level here is a real seniority filter."""
     params = [("category", "Product Management"), ("category", "Product"), ("level", "Entry Level"),
@@ -170,14 +193,21 @@ def write_dashboard(payload):
     (ROOT / "dashboard.html").write_text(t.replace('fetch("jobs.json").then(r=>r.json())', "Promise.resolve(" + data + ")"))
 
 def main():
-    prev = {}
+    prev, prev_full = {}, {}
+    if (ROOT / "data" / "descriptions.json").exists():
+        prev_full = json.loads((ROOT / "data" / "descriptions.json").read_text())
     if OUT.exists():
         prev = {j["key"]: j for j in json.loads(OUT.read_text()).get("jobs", [])}
     raw = []
     for slug in CFG["companies"]["greenhouse"]: raw += list(greenhouse(slug))
     for slug in CFG["companies"]["lever"]: raw += list(lever(slug))
     for slug in CFG["companies"]["ashby"]: raw += list(ashby(slug))
-    raw += list(remotive()) + list(remoteok()) + list(weworkremotely()) + list(muse()) + list(adzuna())
+    on = CFG.get("sources", {})
+    for name, fn in [("remotive", remotive), ("remoteok", remoteok), ("weworkremotely", weworkremotely),
+                     ("muse", muse), ("adzuna", adzuna), ("google", google_jobs)]:
+        if on.get(name, True): raw += list(fn())
+    skip = [c.lower() for c in CFG.get("exclude_companies", [])]
+    raw = [j for j in raw if j["company"].lower() not in skip]
     raw.sort(key=lambda x: -len(x["description"]))
     uniq, twin = [], set()
     for j in raw:
@@ -191,10 +221,21 @@ def main():
         seen.add(j["key"])
         s, why, flags, ok = score(j)
         if not ok: continue
-        j.update(score=s, why=why, flags=flags, first_seen=prev.get(j["key"], {}).get("first_seen", TODAY))
+        j.update(score=s, why=why, flags=flags, first_seen=prev.get(j["key"], {}).get("first_seen", TODAY), last_seen=TODAY)
         full[j["key"]] = j["description"]
         j["description"] = j["description"][:400]  # keep file small
         jobs.append(j)
+    # Google returns only ~10 jobs per search, so keep Google jobs for 21 days after last seen
+    have = {x["key"] for x in jobs}
+    for k, pj in prev.items():
+        if pj.get("source") != "google" or k in have: continue
+        age = (dt.date.today() - dt.date.fromisoformat(pj.get("last_seen", pj["first_seen"]))).days
+        if age > 21: continue
+        pj["description"] = prev_full.get(k, pj["description"])
+        s2, why, flags, ok = score(pj)
+        if not ok: continue
+        pj.update(score=s2, why=why, flags=flags); full[k] = pj["description"]
+        pj["description"] = pj["description"][:400]; jobs.append(pj)
     jobs.sort(key=lambda x: -x["score"])
     (ROOT / "data").mkdir(exist_ok=True)
     (ROOT / "data" / "descriptions.json").write_text(json.dumps(full))

@@ -56,3 +56,18 @@ seniority:
   stretch_companies: [openai, anthropic]
   # Phrases that suggest a more senior hire; each costs 4 points (max 12).
   senior_phrases: [track record, extensive experience, significant experience, deep experience, seasoned, proven ability, proven experience, managing product managers, lead a team of]
+
+# Turn sources on/off. remoteok and weworkremotely are noisy, so they start OFF.
+sources: {remotive: true, remoteok: false, weworkremotely: false, muse: true, adzuna: true, google: true}
+
+# Companies to never show (use lowercase-insensitive exact names as they appear on the dashboard).
+exclude_companies: []
+
+# Google Jobs searches (needs SERPAPI_KEY). Each page = 1 of your 250 free monthly searches.
+# Default below = 7 per day (~210/month). Add or remove lines to spend your searches where you want.
+google_queries:
+  - {q: "product manager", location: "Philadelphia, Pennsylvania, United States", pages: 2}
+  - {q: "associate product manager", location: "Philadelphia, Pennsylvania, United States", pages: 1}
+  - {q: "product manager healthcare", location: "Philadelphia, Pennsylvania, United States", pages: 1}
+  - {q: "product manager", location: "United States", remote: true, pages: 2}
+  - {q: "product manager AI", location: "United States", remote: true, pages: 1}
