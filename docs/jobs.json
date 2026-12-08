@@ -21,31 +21,12 @@
    "url": "https://jobs.ashbyhq.com/openai/43d75302-2eef-46b6-b991-611e705f9fb1",
    "description": "About the Team Customer Education helps customers build the practical skills and confidence to use AI and OpenAI products safely and effectively. We bring together customer insight, learning and enablement expertise, product signals, and measurement to help organizations move from access to durable adoption. We are exploring how learning, practice, assessment, and evidence of capability can become",
    "posted": "2026-11-20",
-   "score": 92,
+   "score": 87,
    "why": [
-    "Title matches your level",
+    "Mid-level title",
     "Skills: roadmap, onboarding, llm, accessibility, cross-functional",
     "Domain: accessibility, ai",
     "Remote"
-   ],
-   "flags": [],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "greenhouse:duolingo:8747171002",
-   "source": "greenhouse",
-   "company": "duolingo",
-   "title": "Senior Product Manager, Growth",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8747171002?gh_jid=8747171002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
-   "posted": "2026-11-02",
-   "score": 90,
-   "why": [
-    "Title matches your level",
-    "Skills: roadmap, prioritization, retention, engagement, experimentation",
-    "Domain: health, accessibility, consumer",
-    "Local/hybrid (Philly area)"
    ],
    "flags": [],
    "first_seen": "2026-12-08"
@@ -59,9 +40,9 @@
    "url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4",
    "description": "About the Team OpenAI\u2019s Ads team is building an advertising experience that helps people discover products and services while supporting broad access to powerful AI. We hold ads to the same high bar for usefulness as the consumer product itself: ads should serve people\u2019s goals, protect their privacy, and remain clearly separate from ChatGPT\u2019s independent answers. About the Role We\u2019re hiring a Prod",
    "posted": "2026-12-02",
-   "score": 85,
+   "score": 80,
    "why": [
-    "Title matches your level",
+    "Mid-level title",
     "Skills: roadmap, generative ai, engagement, experimentation, cross-functional",
     "Domain: accessibility, ai, consumer",
     "Remote"
@@ -78,70 +59,11 @@
    "url": "https://jobs.ashbyhq.com/openai/05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d",
    "description": "ABOUT THE TEAM The Integrity team builds the systems OpenAI uses to understand, prevent, and respond to misuse across our products. We partner with Product, Policy, Safety Systems, User Operations, Security, Legal, Privacy, OpenAI for Government, and research teams to turn policy and threat models into product controls, review workflows, measurement systems, and enforcement paths. ABOUT THE ROLE W",
    "posted": "2026-05-07",
-   "score": 75,
+   "score": 70,
    "why": [
-    "Title matches your level",
+    "Mid-level title",
     "Skills: roadmap, retention, api, prompt",
     "Domain: health, accessibility, ai",
-    "Remote"
-   ],
-   "flags": [],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "ashby:openai:efae0a22-24d6-4562-834c-1110c5e7677b",
-   "source": "ashby",
-   "company": "openai",
-   "title": "Product Manager, Frontier Risks Safety",
-   "location": "San Francisco Remote",
-   "url": "https://jobs.ashbyhq.com/openai/efae0a22-24d6-4562-834c-1110c5e7677b",
-   "description": "About the Team The Frontier Risks Safety team sets out safety requirements and executes planning for frontier model launches, including biological and cyber risks and government models. We work across research, engineering, and policy to assess risks, define and validate safeguards, and drive safety readiness throughout the model development and deployment process. We also help shape frontier trus",
-   "posted": "2026-11-19",
-   "score": 71,
-   "why": [
-    "Title matches your level",
-    "Skills: roadmap, ios",
-    "Domain: accessibility",
-    "Remote"
-   ],
-   "flags": [],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "ashby:openai:89959eee-bd3a-4564-9c47-e4771c6c1e0f",
-   "source": "ashby",
-   "company": "openai",
-   "title": "Product Manager, ChatGPT Business Growth",
-   "location": "San Francisco Remote",
-   "url": "https://jobs.ashbyhq.com/openai/89959eee-bd3a-4564-9c47-e4771c6c1e0f",
-   "description": "About the Team The ChatGPT Business Growth team helps businesses discover ChatGPT, bring their teams on board, and make AI part of their everyday work. We build experiences that help owners, admins, and members get lasting value from ChatGPT, from creating a Business workspace to sharing useful work, building habits, and expanding adoption across a team. About the Role We\u2019re looking for an experie",
-   "posted": "2026-11-19",
-   "score": 68,
-   "why": [
-    "Title matches your level",
-    "Skills: roadmap, activation, retention, experimentation, go-to-market",
-    "Domain: accessibility",
-    "Remote"
-   ],
-   "flags": [
-    "Asks 6+ yrs"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "ashby:ramp:a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
-   "source": "ashby",
-   "company": "ramp",
-   "title": "Product Manager | Bill Pay",
-   "location": "New York, NY (HQ) Remote",
-   "url": "https://jobs.ashbyhq.com/ramp/a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
-   "description": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and hig",
-   "posted": "2026-11-12",
-   "score": 68,
-   "why": [
-    "Title matches your level",
-    "Skills: roadmap",
-    "Domain: health, accessibility",
     "Remote"
    ],
    "flags": [],
@@ -156,9 +78,9 @@
    "url": "https://jobs.ashbyhq.com/openai/2893060b-3795-4780-b538-48bb7d52254b",
    "description": "About the Team OpenAI's Governance, Risk, and Compliance team works within Security to connect obligations and customer commitments to effective controls and reliable evidence. We partner across the organization to make security easier to put into practice and easier to understand. About the Role We are hiring a Technical Product Manager to own the vision and build the systems behind GRC and Secur",
    "posted": "2026-11-18",
-   "score": 63,
+   "score": 58,
    "why": [
-    "Title matches your level",
+    "Mid-level title",
     "Domain: accessibility",
     "Remote"
    ],
@@ -174,157 +96,15 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5393452008",
    "description": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Governments do some of the most consequential w",
    "posted": "2026-12-01",
-   "score": 58,
+   "score": 45,
    "why": [
-    "Title matches your level",
+    "Mid-level title",
     "Skills: roadmap, ios, go-to-market",
     "Domain: ai",
     "Remote"
    ],
    "flags": [
-    "Asks 7+ yrs"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "lever:spotify:e7b01c1e-4246-4f31-83ea-9219c8b22c83",
-   "source": "lever",
-   "company": "spotify",
-   "title": "Senior Product Manager - Audiobooks Format Foundations",
-   "location": "London Remote",
-   "url": "https://jobs.lever.co/spotify/e7b01c1e-4246-4f31-83ea-9219c8b22c83",
-   "description": "We design Spotify\u2019s consumer experience - end to end, moment to moment, across every screen, platform, and partner integration. Our mission is to make listening feel effortless, personal, and joyful for billions of users around the world. That means turning complexity into clarity across hundreds of touchpoints\u2014from our mobile and desktop apps to the smart speakers, TVs, cars, and integrations whe",
-   "posted": "",
-   "score": 58,
-   "why": [
-    "Title matches your level",
-    "Skills: mobile",
-    "Domain: consumer",
-    "Remote"
-   ],
-   "flags": [],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "ashby:linear:b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
-   "source": "ashby",
-   "company": "linear",
-   "title": "Product Manager",
-   "location": "North America Remote",
-   "url": "https://jobs.ashbyhq.com/linear/b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
-   "description": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we\u2019re shaping the tools this new era requires. Founded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North Ame",
-   "posted": "2026-01-21",
-   "score": 56,
-   "why": [
-    "Title matches your level",
-    "Skills: ios, api",
-    "Domain: accessibility",
-    "Remote"
-   ],
-   "flags": [
-    "Asks 6+ yrs"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "ashby:openai:cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b",
-   "source": "ashby",
-   "company": "openai",
-   "title": "Product Manager, Youth",
-   "location": "San Francisco Remote",
-   "url": "https://jobs.ashbyhq.com/openai/cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b",
-   "description": "ABOUT THE TEAM About the Team: Our team brings OpenAI\u2019s most capable technology to the world through our products. We've released ChatGPT, GPT5.6, and Codex. We empower consumers and developers alike to use and access our state-of-the-art AI models, allowing them to do things that they\u2019ve never been able to before. Across all product lines, we ensure that these powerful tools are used responsibly.",
-   "posted": "2026-08-21",
-   "score": 53,
-   "why": [
-    "Title matches your level",
-    "Skills: roadmap, accessibility, cross-functional, api",
-    "Domain: accessibility, consumer",
-    "Remote"
-   ],
-   "flags": [
-    "Asks 10+ yrs"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "greenhouse:duolingo:8932477002",
-   "source": "greenhouse",
-   "company": "duolingo",
-   "title": "Staff Product Manager, Core App Experience",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8932477002?gh_jid=8932477002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
-   "posted": "2026-11-05",
-   "score": 50,
-   "why": [
-    "Skills: roadmap, mobile",
-    "Domain: health, accessibility",
-    "Local/hybrid (Philly area)"
-   ],
-   "flags": [
-    "Senior-level title"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "greenhouse:duolingo:8973067002",
-   "source": "greenhouse",
-   "company": "duolingo",
-   "title": "Staff Product Manager, Conversational AI",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8973067002?gh_jid=8973067002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
-   "posted": "2026-12-04",
-   "score": 48,
-   "why": [
-    "Skills: roadmap",
-    "Domain: health, accessibility, consumer",
-    "Local/hybrid (Philly area)"
-   ],
-   "flags": [
-    "Senior-level title"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "greenhouse:duolingo:8962987002",
-   "source": "greenhouse",
-   "company": "duolingo",
-   "title": "Staff Product Manager, Growth ML",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8962987002?gh_jid=8962987002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
-   "posted": "2026-12-07",
-   "score": 48,
-   "why": [
-    "Skills: cross-functional, mobile",
-    "Domain: health, accessibility, ai",
-    "Local/hybrid (Philly area)"
-   ],
-   "flags": [
-    "Senior-level title"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "ashby:openai:83f6d415-9462-4afc-a539-ca8d996e011a",
-   "source": "ashby",
-   "company": "openai",
-   "title": "Product Manager, Enterprise Identity",
-   "location": "San Francisco Remote",
-   "url": "https://jobs.ashbyhq.com/openai/83f6d415-9462-4afc-a539-ca8d996e011a",
-   "description": "About the Team: About the Team: Our team brings OpenAI\u2019s most capable technology to the world through our products. We've released ChatGPT, GPT6-Astra, and Codex. We empower consumers and developers alike to use and access our state-of-the-art AI models, allowing them to do things that they\u2019ve never been able to before. Across OpenAI\u2019s enterprise product suite, it is critical to offer organization",
-   "posted": "2026-09-21",
-   "score": 48,
-   "why": [
-    "Title matches your level",
-    "Skills: roadmap, cross-functional, api",
-    "Domain: accessibility, ai, consumer",
-    "Remote"
-   ],
-   "flags": [
-    "Asks 10+ yrs"
+    "Asks 7+ yrs experience"
    ],
    "first_seen": "2026-12-08"
   },
@@ -337,15 +117,15 @@
    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8434457",
    "description": "Hi, we're Oscar. We're hiring a Group Product Manager, Lucie Platform to join our Product Management team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. &nbsp; Abo",
    "posted": "2026-12-01",
-   "score": 46,
+   "score": 45,
    "why": [
     "Skills: roadmap, llm, usability, ios",
     "Domain: health, accessibility, ai",
     "Remote"
    ],
    "flags": [
-    "Senior-level title",
-    "Asks 7+ yrs"
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience"
    ],
    "first_seen": "2026-12-08"
   },
@@ -358,35 +138,15 @@
    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8434638",
    "description": "Hi, we're Oscar. We're hiring a Group Product Manager, Lucie Platform to join our Product Management team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. &nbsp; Abo",
    "posted": "2026-12-01",
-   "score": 46,
+   "score": 45,
    "why": [
     "Skills: roadmap, llm, usability, ios",
     "Domain: health, accessibility, ai",
     "Remote"
    ],
    "flags": [
-    "Senior-level title",
-    "Asks 7+ yrs"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "greenhouse:duolingo:8827944002",
-   "source": "greenhouse",
-   "company": "duolingo",
-   "title": "Staff Product Manager, Learning",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8827944002?gh_jid=8827944002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
-   "posted": "2026-12-07",
-   "score": 46,
-   "why": [
-    "Skills: cross-functional",
-    "Domain: health, accessibility",
-    "Local/hybrid (Philly area)"
-   ],
-   "flags": [
-    "Senior-level title"
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience"
    ],
    "first_seen": "2026-12-08"
   },
@@ -399,15 +159,15 @@
    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8400965",
    "description": "Hi, we're Oscar. We're hiring a Staff Product Manager, Virtual Care to join our Product team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. &nbsp; About the role: ",
    "posted": "2026-12-01",
-   "score": 43,
+   "score": 45,
    "why": [
     "Skills: user research, roadmap, prioritization",
     "Domain: health, accessibility, consumer",
     "Remote"
    ],
    "flags": [
-    "Senior-level title",
-    "Asks 7+ yrs"
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience"
    ],
    "first_seen": "2026-12-08"
   },
@@ -420,15 +180,241 @@
    "url": "https://oscarhealth.com/careers/jobs?gh_jid=8400961",
    "description": "Hi, we're Oscar. We're hiring a Staff Product Manager, Virtual Care to join our Product team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. &nbsp; About the role: ",
    "posted": "2026-12-01",
-   "score": 43,
+   "score": 45,
    "why": [
     "Skills: user research, roadmap, prioritization",
     "Domain: health, accessibility, consumer",
     "Remote"
    ],
    "flags": [
-    "Senior-level title",
-    "Asks 7+ yrs"
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "greenhouse:duolingo:8747171002",
+   "source": "greenhouse",
+   "company": "duolingo",
+   "title": "Senior Product Manager, Growth",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8747171002?gh_jid=8747171002",
+   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
+   "posted": "2026-11-02",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, prioritization, retention, engagement, experimentation",
+    "Domain: health, accessibility, consumer",
+    "Local/hybrid (Philly area)"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "greenhouse:duolingo:8973067002",
+   "source": "greenhouse",
+   "company": "duolingo",
+   "title": "Staff Product Manager, Conversational AI",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8973067002?gh_jid=8973067002",
+   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
+   "posted": "2026-12-04",
+   "score": 45,
+   "why": [
+    "Skills: roadmap",
+    "Domain: health, accessibility, consumer",
+    "Local/hybrid (Philly area)"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "greenhouse:duolingo:8932477002",
+   "source": "greenhouse",
+   "company": "duolingo",
+   "title": "Staff Product Manager, Core App Experience",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8932477002?gh_jid=8932477002",
+   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
+   "posted": "2026-11-05",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, mobile",
+    "Domain: health, accessibility",
+    "Local/hybrid (Philly area)"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "greenhouse:duolingo:8962987002",
+   "source": "greenhouse",
+   "company": "duolingo",
+   "title": "Staff Product Manager, Growth ML",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8962987002?gh_jid=8962987002",
+   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
+   "posted": "2026-12-07",
+   "score": 45,
+   "why": [
+    "Skills: cross-functional, mobile",
+    "Domain: health, accessibility, ai",
+    "Local/hybrid (Philly area)"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "greenhouse:duolingo:8827944002",
+   "source": "greenhouse",
+   "company": "duolingo",
+   "title": "Staff Product Manager, Learning",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8827944002?gh_jid=8827944002",
+   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
+   "posted": "2026-12-07",
+   "score": 45,
+   "why": [
+    "Skills: cross-functional",
+    "Domain: health, accessibility",
+    "Local/hybrid (Philly area)"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "ashby:openai:efae0a22-24d6-4562-834c-1110c5e7677b",
+   "source": "ashby",
+   "company": "openai",
+   "title": "Product Manager, Frontier Risks Safety",
+   "location": "San Francisco Remote",
+   "url": "https://jobs.ashbyhq.com/openai/efae0a22-24d6-4562-834c-1110c5e7677b",
+   "description": "About the Team The Frontier Risks Safety team sets out safety requirements and executes planning for frontier model launches, including biological and cyber risks and government models. We work across research, engineering, and policy to assess risks, define and validate safeguards, and drive safety readiness throughout the model development and deployment process. We also help shape frontier trus",
+   "posted": "2026-11-19",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, ios",
+    "Domain: accessibility",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "ashby:openai:cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b",
+   "source": "ashby",
+   "company": "openai",
+   "title": "Product Manager, Youth",
+   "location": "San Francisco Remote",
+   "url": "https://jobs.ashbyhq.com/openai/cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b",
+   "description": "ABOUT THE TEAM About the Team: Our team brings OpenAI\u2019s most capable technology to the world through our products. We've released ChatGPT, GPT5.6, and Codex. We empower consumers and developers alike to use and access our state-of-the-art AI models, allowing them to do things that they\u2019ve never been able to before. Across all product lines, we ensure that these powerful tools are used responsibly.",
+   "posted": "2026-08-21",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, accessibility, cross-functional, api",
+    "Domain: accessibility, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 10+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "ashby:openai:83f6d415-9462-4afc-a539-ca8d996e011a",
+   "source": "ashby",
+   "company": "openai",
+   "title": "Product Manager, Enterprise Identity",
+   "location": "San Francisco Remote",
+   "url": "https://jobs.ashbyhq.com/openai/83f6d415-9462-4afc-a539-ca8d996e011a",
+   "description": "About the Team: About the Team: Our team brings OpenAI\u2019s most capable technology to the world through our products. We've released ChatGPT, GPT6-Astra, and Codex. We empower consumers and developers alike to use and access our state-of-the-art AI models, allowing them to do things that they\u2019ve never been able to before. Across OpenAI\u2019s enterprise product suite, it is critical to offer organization",
+   "posted": "2026-09-21",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, cross-functional, api",
+    "Domain: accessibility, ai, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 10+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "ashby:openai:89959eee-bd3a-4564-9c47-e4771c6c1e0f",
+   "source": "ashby",
+   "company": "openai",
+   "title": "Product Manager, ChatGPT Business Growth",
+   "location": "San Francisco Remote",
+   "url": "https://jobs.ashbyhq.com/openai/89959eee-bd3a-4564-9c47-e4771c6c1e0f",
+   "description": "About the Team The ChatGPT Business Growth team helps businesses discover ChatGPT, bring their teams on board, and make AI part of their everyday work. We build experiences that help owners, admins, and members get lasting value from ChatGPT, from creating a Business workspace to sharing useful work, building habits, and expanding adoption across a team. About the Role We\u2019re looking for an experie",
+   "posted": "2026-11-19",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, activation, retention, experimentation, go-to-market",
+    "Domain: accessibility",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 6+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "ashby:ramp:a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
+   "source": "ashby",
+   "company": "ramp",
+   "title": "Product Manager | Bill Pay",
+   "location": "New York, NY (HQ) Remote",
+   "url": "https://jobs.ashbyhq.com/ramp/a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
+   "description": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and hig",
+   "posted": "2026-11-12",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap",
+    "Domain: health, accessibility",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "ashby:linear:b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
+   "source": "ashby",
+   "company": "linear",
+   "title": "Product Manager",
+   "location": "North America Remote",
+   "url": "https://jobs.ashbyhq.com/linear/b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
+   "description": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we\u2019re shaping the tools this new era requires. Founded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North Ame",
+   "posted": "2026-01-21",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: ios, api",
+    "Domain: accessibility",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 6+ yrs experience"
    ],
    "first_seen": "2026-12-08"
   },
@@ -448,7 +434,27 @@
     "Remote"
    ],
    "flags": [
-    "Senior-level title"
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "lever:spotify:e7b01c1e-4246-4f31-83ea-9219c8b22c83",
+   "source": "lever",
+   "company": "spotify",
+   "title": "Senior Product Manager - Audiobooks Format Foundations",
+   "location": "London Remote",
+   "url": "https://jobs.lever.co/spotify/e7b01c1e-4246-4f31-83ea-9219c8b22c83",
+   "description": "We design Spotify\u2019s consumer experience - end to end, moment to moment, across every screen, platform, and partner integration. Our mission is to make listening feel effortless, personal, and joyful for billions of users around the world. That means turning complexity into clarity across hundreds of touchpoints\u2014from our mobile and desktop apps to the smart speakers, TVs, cars, and integrations whe",
+   "posted": "",
+   "score": 36,
+   "why": [
+    "Skills: mobile",
+    "Domain: consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08"
   }
