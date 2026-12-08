@@ -1,17 +1,163 @@
 {
  "updated": "2026-12-08",
- "count": 22,
+ "count": 96,
  "failed": [
-  "boards-api.greenhouse.io/v1/boards/headspace/jobs",
-  "boards-api.greenhouse.io/v1/boards/sword-health/jobs",
-  "boards-api.greenhouse.io/v1/boards/tempus/jobs",
-  "boards-api.greenhouse.io/v1/boards/flatiron/jobs",
-  "boards-api.greenhouse.io/v1/boards/ro/jobs",
-  "boards-api.greenhouse.io/v1/boards/color/jobs",
   "boards-api.greenhouse.io/v1/boards/spring-health/jobs",
   "api.ashbyhq.com/posting-api/job-board/hippocratic-ai"
  ],
  "jobs": [
+  {
+   "key": "wwr:Reddit:https://weworkremotely.com/remote-jobs/reddit-product-manager-developer-ecosystem",
+   "source": "wwr",
+   "company": "Reddit",
+   "title": "Product Manager, Developer Ecosystem",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-developer-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - United States Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the",
+   "posted": "",
+   "score": 84,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, onboarding, llm, retention, cross-functional",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Sezzle:https://weworkremotely.com/remote-jobs/sezzle-product-manager-intern-shopx-rewards-1",
+   "source": "wwr",
+   "company": "Sezzle",
+   "title": "Product Manager Intern, ShopX(Rewards)",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-product-manager-intern-shopx-rewards-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Colombia, Remote About the Role: We are seeking a curious, driven, and thoughtful Product Intern to join our Shopper Experience (Rewards) team. This role presents an exciting opportunity to thrive in a dynamic, fast-paced environment within a growing team, with abundant prospects for career advancement. If you want to understand how a consumer app earns daily engagement, there\u2019s no b",
+   "posted": "",
+   "score": 80,
+   "why": [
+    "Mid-level title",
+    "Skills: retention, engagement, a/b test, experimentation, cross-functional",
+    "Domain: ai, consumer",
+    "Remote"
+   ],
+   "flags": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Glean:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-healthcare",
+   "source": "wwr",
+   "company": "Glean",
+   "title": "Forward Deployed Product Manager, Healthcare",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-healthcare?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry\u2019s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, ",
+   "posted": "",
+   "score": 77,
+   "why": [
+    "Mid-level title",
+    "Skills: onboarding, llm, analytics, 0-to-1, api",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Glean:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing",
+   "source": "wwr",
+   "company": "Glean",
+   "title": "Forward Deployed Product Manager, Manufacturing",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-manufacturing?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry\u2019s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, ",
+   "posted": "",
+   "score": 74,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, onboarding, llm, 0-to-1, api",
+    "Domain: ai, consumer",
+    "Remote"
+   ],
+   "flags": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Glean:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-consumer-retail",
+   "source": "wwr",
+   "company": "Glean",
+   "title": "Forward Deployed Product Manager, Consumer & Retail",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-consumer-retail?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry\u2019s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, ",
+   "posted": "",
+   "score": 74,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, onboarding, llm, 0-to-1, api",
+    "Domain: ai, consumer",
+    "Remote"
+   ],
+   "flags": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Reddit:https://weworkremotely.com/remote-jobs/reddit-product-manager-ecosystem-relevance",
+   "source": "wwr",
+   "company": "Reddit",
+   "title": "Product Manager, Ecosystem Relevance",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-ecosystem-relevance?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - United States Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the",
+   "posted": "",
+   "score": 73,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, retention, engagement, cross-functional",
+    "Domain: health, consumer",
+    "Remote"
+   ],
+   "flags": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Glean:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-financial-services",
+   "source": "wwr",
+   "company": "Glean",
+   "title": "Forward Deployed Product Manager, Financial Services",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry\u2019s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, ",
+   "posted": "",
+   "score": 71,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, onboarding, llm, 0-to-1, api",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Glean:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences",
+   "source": "wwr",
+   "company": "Glean",
+   "title": "Forward Deployed Product Manager, Life Sciences",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager-life-sciences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry\u2019s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, ",
+   "posted": "",
+   "score": 69,
+   "why": [
+    "Mid-level title",
+    "Skills: onboarding, llm, 0-to-1, api",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [],
+   "first_seen": "2026-12-08"
+  },
   {
    "key": "ashby:openai:43d75302-2eef-46b6-b991-611e705f9fb1",
    "source": "ashby",
@@ -21,11 +167,51 @@
    "url": "https://jobs.ashbyhq.com/openai/43d75302-2eef-46b6-b991-611e705f9fb1",
    "description": "About the Team Customer Education helps customers build the practical skills and confidence to use AI and OpenAI products safely and effectively. We bring together customer insight, learning and enablement expertise, product signals, and measurement to help organizations move from access to durable adoption. We are exploring how learning, practice, assessment, and evidence of capability can become",
    "posted": "2026-11-20",
-   "score": 87,
+   "score": 67,
    "why": [
     "Mid-level title",
-    "Skills: roadmap, onboarding, llm, accessibility, cross-functional",
-    "Domain: accessibility, ai",
+    "Skills: roadmap, onboarding, llm, cross-functional, 0-to-1",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [
+    "Highly competitive employer; usually hires senior PMs"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Glean:https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager",
+   "source": "wwr",
+   "company": "Glean",
+   "title": "Forward Deployed Product Manager",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/glean-forward-deployed-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - US About Glean: Glean is the Work AI platform that helps everyone work smarter with AI. What began as the industry\u2019s most advanced enterprise search has evolved into a full-scale Work AI ecosystem, powering intelligent Search, an AI Assistant, and scalable AI agents on one secure, open platform. With over 100 enterprise SaaS connectors, flexible LLM choice, and robust APIs, ",
+   "posted": "",
+   "score": 66,
+   "why": [
+    "Mid-level title",
+    "Skills: onboarding, llm, 0-to-1, api",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Sezzle:https://weworkremotely.com/remote-jobs/sezzle-product-manager-intern-shopx-rewards",
+   "source": "wwr",
+   "company": "Sezzle",
+   "title": "Product Manager Intern, ShopX(Rewards)",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/sezzle-product-manager-intern-shopx-rewards?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Mexico, Remote About Sezzle: With a mission to financially empower the next generation, Sezzle is revolutionizing the shopping experience beyond payments, blending cutting-edge tech with a wide range of flexible payment options designed to give customers more choice, accessibility, and a smarter overall experience. We're not just transforming payments; we're redefining how people dis",
+   "posted": "",
+   "score": 65,
+   "why": [
+    "Mid-level title",
+    "Skills: cross-functional, ios",
+    "Domain: ai, consumer",
     "Remote"
    ],
    "flags": [],
@@ -40,11 +226,51 @@
    "url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4",
    "description": "About the Team OpenAI\u2019s Ads team is building an advertising experience that helps people discover products and services while supporting broad access to powerful AI. We hold ads to the same high bar for usefulness as the consumer product itself: ads should serve people\u2019s goals, protect their privacy, and remain clearly separate from ChatGPT\u2019s independent answers. About the Role We\u2019re hiring a Prod",
    "posted": "2026-12-02",
-   "score": 80,
+   "score": 64,
    "why": [
     "Mid-level title",
     "Skills: roadmap, generative ai, engagement, experimentation, cross-functional",
-    "Domain: accessibility, ai, consumer",
+    "Domain: ai, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Highly competitive employer; usually hires senior PMs"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Reddit:https://weworkremotely.com/remote-jobs/reddit-product-manager-ai-foundations",
+   "source": "wwr",
+   "company": "Reddit",
+   "title": "Product Manager, AI Foundations",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-product-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - United States Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the",
+   "posted": "",
+   "score": 64,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, onboarding",
+    "Domain: health, ai, consumer",
+    "Remote"
+   ],
+   "flags": [],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Maven Clinic:https://weworkremotely.com/remote-jobs/maven-clinic-product-manager-care-delivery",
+   "source": "wwr",
+   "company": "Maven Clinic",
+   "title": "Product Manager, Care Delivery",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-product-manager-care-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: San Francisco, CA; Remote, US Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting ",
+   "posted": "",
+   "score": 63,
+   "why": [
+    "Mid-level title",
+    "Skills: cross-functional, api",
+    "Domain: health, ai, consumer",
     "Remote"
    ],
    "flags": [],
@@ -59,29 +285,31 @@
    "url": "https://jobs.ashbyhq.com/openai/05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d",
    "description": "ABOUT THE TEAM The Integrity team builds the systems OpenAI uses to understand, prevent, and respond to misuse across our products. We partner with Product, Policy, Safety Systems, User Operations, Security, Legal, Privacy, OpenAI for Government, and research teams to turn policy and threat models into product controls, review workflows, measurement systems, and enforcement paths. ABOUT THE ROLE W",
    "posted": "2026-05-07",
-   "score": 70,
-   "why": [
-    "Mid-level title",
-    "Skills: roadmap, retention, api, prompt",
-    "Domain: health, accessibility, ai",
-    "Remote"
-   ],
-   "flags": [],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "ashby:openai:2893060b-3795-4780-b538-48bb7d52254b",
-   "source": "ashby",
-   "company": "openai",
-   "title": "Technical Product Manager, GRC Systems",
-   "location": "San Francisco Remote",
-   "url": "https://jobs.ashbyhq.com/openai/2893060b-3795-4780-b538-48bb7d52254b",
-   "description": "About the Team OpenAI's Governance, Risk, and Compliance team works within Security to connect obligations and customer commitments to effective controls and reliable evidence. We partner across the organization to make security easier to put into practice and easier to understand. About the Role We are hiring a Technical Product Manager to own the vision and build the systems behind GRC and Secur",
-   "posted": "2026-11-18",
    "score": 58,
    "why": [
     "Mid-level title",
-    "Domain: accessibility",
+    "Skills: roadmap, retention, api, prompt",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Highly competitive employer; usually hires senior PMs"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Bitwarden:https://weworkremotely.com/remote-jobs/bitwarden-product-manager-platform",
+   "source": "wwr",
+   "company": "Bitwarden",
+   "title": "Product Manager - Platform",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/bitwarden-product-manager-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote US Product Manager - Platform Bitwarden empowers enterprises, developers, and individuals to securely store and share sensitive data. With a transparent, open-source approach to password management, secrets management, and passwordless and passkey innovations, Bitwarden makes it easy for users to extend robust security practices across all online activities. Founded in 2016 wi",
+   "posted": "",
+   "score": 50,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, prioritization, retention, cross-functional, api",
     "Remote"
    ],
    "flags": [],
@@ -104,7 +332,8 @@
     "Remote"
    ],
    "flags": [
-    "Asks 7+ yrs experience"
+    "Asks 7+ yrs experience",
+    "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08"
   },
@@ -120,7 +349,7 @@
    "score": 45,
    "why": [
     "Skills: roadmap, llm, usability, ios",
-    "Domain: health, accessibility, ai",
+    "Domain: health, ai, consumer",
     "Remote"
    ],
    "flags": [
@@ -141,7 +370,7 @@
    "score": 45,
    "why": [
     "Skills: roadmap, llm, usability, ios",
-    "Domain: health, accessibility, ai",
+    "Domain: health, ai, consumer",
     "Remote"
    ],
    "flags": [
@@ -162,7 +391,7 @@
    "score": 45,
    "why": [
     "Skills: user research, roadmap, prioritization",
-    "Domain: health, accessibility, consumer",
+    "Domain: health, consumer",
     "Remote"
    ],
    "flags": [
@@ -183,7 +412,7 @@
    "score": 45,
    "why": [
     "Skills: user research, roadmap, prioritization",
-    "Domain: health, accessibility, consumer",
+    "Domain: health, consumer",
     "Remote"
    ],
    "flags": [
@@ -204,47 +433,7 @@
    "score": 45,
    "why": [
     "Skills: roadmap, prioritization, retention, engagement, experimentation",
-    "Domain: health, accessibility, consumer",
-    "Local/hybrid (Philly area)"
-   ],
-   "flags": [
-    "Senior-level title (too high for ~2 yrs PM)"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "greenhouse:duolingo:8973067002",
-   "source": "greenhouse",
-   "company": "duolingo",
-   "title": "Staff Product Manager, Conversational AI",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8973067002?gh_jid=8973067002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
-   "posted": "2026-12-04",
-   "score": 45,
-   "why": [
-    "Skills: roadmap",
-    "Domain: health, accessibility, consumer",
-    "Local/hybrid (Philly area)"
-   ],
-   "flags": [
-    "Senior-level title (too high for ~2 yrs PM)"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "greenhouse:duolingo:8932477002",
-   "source": "greenhouse",
-   "company": "duolingo",
-   "title": "Staff Product Manager, Core App Experience",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8932477002?gh_jid=8932477002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
-   "posted": "2026-11-05",
-   "score": 45,
-   "why": [
-    "Skills: roadmap, mobile",
-    "Domain: health, accessibility",
+    "Domain: consumer",
     "Local/hybrid (Philly area)"
    ],
    "flags": [
@@ -264,52 +453,11 @@
    "score": 45,
    "why": [
     "Skills: cross-functional, mobile",
-    "Domain: health, accessibility, ai",
+    "Domain: ai, consumer",
     "Local/hybrid (Philly area)"
    ],
    "flags": [
     "Senior-level title (too high for ~2 yrs PM)"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "greenhouse:duolingo:8827944002",
-   "source": "greenhouse",
-   "company": "duolingo",
-   "title": "Staff Product Manager, Learning",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8827944002?gh_jid=8827944002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
-   "posted": "2026-12-07",
-   "score": 45,
-   "why": [
-    "Skills: cross-functional",
-    "Domain: health, accessibility",
-    "Local/hybrid (Philly area)"
-   ],
-   "flags": [
-    "Senior-level title (too high for ~2 yrs PM)"
-   ],
-   "first_seen": "2026-12-08"
-  },
-  {
-   "key": "ashby:openai:efae0a22-24d6-4562-834c-1110c5e7677b",
-   "source": "ashby",
-   "company": "openai",
-   "title": "Product Manager, Frontier Risks Safety",
-   "location": "San Francisco Remote",
-   "url": "https://jobs.ashbyhq.com/openai/efae0a22-24d6-4562-834c-1110c5e7677b",
-   "description": "About the Team The Frontier Risks Safety team sets out safety requirements and executes planning for frontier model launches, including biological and cyber risks and government models. We work across research, engineering, and policy to assess risks, define and validate safeguards, and drive safety readiness throughout the model development and deployment process. We also help shape frontier trus",
-   "posted": "2026-11-19",
-   "score": 45,
-   "why": [
-    "Mid-level title",
-    "Skills: roadmap, ios",
-    "Domain: accessibility",
-    "Remote"
-   ],
-   "flags": [
-    "Asks 5+ yrs experience"
    ],
    "first_seen": "2026-12-08"
   },
@@ -325,12 +473,13 @@
    "score": 45,
    "why": [
     "Mid-level title",
-    "Skills: roadmap, accessibility, cross-functional, api",
-    "Domain: accessibility, consumer",
+    "Skills: roadmap, cross-functional, api",
+    "Domain: consumer",
     "Remote"
    ],
    "flags": [
-    "Asks 10+ yrs experience"
+    "Asks 10+ yrs experience",
+    "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08"
   },
@@ -347,33 +496,1061 @@
    "why": [
     "Mid-level title",
     "Skills: roadmap, cross-functional, api",
-    "Domain: accessibility, ai, consumer",
+    "Domain: ai, consumer",
     "Remote"
    ],
    "flags": [
-    "Asks 10+ yrs experience"
+    "Asks 10+ yrs experience",
+    "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08"
   },
   {
-   "key": "ashby:openai:89959eee-bd3a-4564-9c47-e4771c6c1e0f",
-   "source": "ashby",
-   "company": "openai",
-   "title": "Product Manager, ChatGPT Business Growth",
-   "location": "San Francisco Remote",
-   "url": "https://jobs.ashbyhq.com/openai/89959eee-bd3a-4564-9c47-e4771c6c1e0f",
-   "description": "About the Team The ChatGPT Business Growth team helps businesses discover ChatGPT, bring their teams on board, and make AI part of their everyday work. We build experiences that help owners, admins, and members get lasting value from ChatGPT, from creating a Business workspace to sharing useful work, building habits, and expanding adoption across a team. About the Role We\u2019re looking for an experie",
-   "posted": "2026-11-19",
+   "key": "remoteok:Miratech:1138573",
+   "source": "remoteok",
+   "company": "Miratech",
+   "title": "Technical Product Manager",
+   "location": "Remote US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-product-manager-miratech-1138573",
+   "description": "Company Description Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's largest enterprises. By partnering with both large and small players, we stay at the leading edge of technology, remain nimble even as a global leader, and create",
+   "posted": "2026-12-04",
    "score": 45,
    "why": [
     "Mid-level title",
-    "Skills: roadmap, activation, retention, experimentation, go-to-market",
-    "Domain: accessibility",
+    "Skills: roadmap, generative ai, prioritization, engagement, cross-functional",
+    "Domain: health, ai",
     "Remote"
    ],
    "flags": [
     "Asks 6+ yrs experience"
    ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Tailscale:https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity",
+   "source": "wwr",
+   "company": "Tailscale",
+   "title": "Product Manager, Workload Connectivity",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-workload-connectivity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe connection eff",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, activation, retention, cross-functional, api",
+    "Domain: consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 7+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Upstart:https://weworkremotely.com/remote-jobs/upstart-senior-product-manager-payments",
+   "source": "wwr",
+   "company": "Upstart",
+   "title": "Senior Product Manager, Payments",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/upstart-senior-product-manager-payments?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: United States | Remote About Upstart At Upstart, we\u2019re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with b",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, experimentation, cross-functional, analytics",
+    "Domain: health, ai, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Upstart:https://weworkremotely.com/remote-jobs/upstart-senior-product-manager",
+   "source": "wwr",
+   "company": "Upstart",
+   "title": "Senior Product Manager",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/upstart-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: United States | Remote About Upstart At Upstart, we\u2019re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with b",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, activation, retention, engagement, experimentation",
+    "Domain: ai, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Twilio:https://weworkremotely.com/remote-jobs/twilio-principal-product-manager-l5",
+   "source": "wwr",
+   "company": "Twilio",
+   "title": "Principal, Product Manager ( L5)",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/twilio-principal-product-manager-l5?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - US Who we are At Twilio, we\u2019re shaping the future of communications, all from the comfort of our homes. We deliver innovative solutions to hundreds of thousands of businesses and empower millions of developers worldwide to craft personalized customer experiences. Our dedication to remote-first work , and strong culture of connection and global inclusion means that no matter ",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: user research, engagement, experimentation, ai/ml, cross-functional",
+    "Domain: health",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience",
+    "Senior-sounding language"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Coinbase:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-wallets-and-defi",
+   "source": "wwr",
+   "company": "Coinbase",
+   "title": "Product Manager II, Wallets and DeFi",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-wallets-and-defi?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complace",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Entry/mid-level title",
+    "Skills: roadmap, generative ai, prioritization, 0-to-1, api",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Coinbase:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-prime-onchain",
+   "source": "wwr",
+   "company": "Coinbase",
+   "title": "Product Manager II, Prime Onchain",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-prime-onchain?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complace",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Entry/mid-level title",
+    "Skills: roadmap, generative ai, prioritization, cross-functional",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Tailscale:https://weworkremotely.com/remote-jobs/tailscale-product-manager-identity-1",
+   "source": "wwr",
+   "company": "Tailscale",
+   "title": "Product Manager, Identity",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-identity-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote (United States) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe connect",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, onboarding, api",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 4+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Tailscale:https://weworkremotely.com/remote-jobs/tailscale-product-manager-identity",
+   "source": "wwr",
+   "company": "Tailscale",
+   "title": "Product Manager, Identity",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-identity?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe connection eff",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, onboarding, api",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 4+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Coinbase:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-payment-experiences",
+   "source": "wwr",
+   "company": "Coinbase",
+   "title": "Product Manager II, Payment Experiences",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-payment-experiences?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complace",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Entry/mid-level title",
+    "Skills: roadmap, cross-functional, api",
+    "Domain: health, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 6+ yrs experience",
+    "Senior-sounding language"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Coinbase:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-growth-notifications",
+   "source": "wwr",
+   "company": "Coinbase",
+   "title": "Product Manager II, Growth - Notifications",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-growth-notifications?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complace",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Entry/mid-level title",
+    "Skills: roadmap, generative ai, activation, retention, engagement",
+    "Domain: health, ai, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Maven Clinic:https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager",
+   "source": "wwr",
+   "company": "Maven Clinic",
+   "title": "Senior Product Manager",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: San Francisco, CA; Remote, US Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, parenting ",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: onboarding, retention, 0-to-1, api",
+    "Domain: health, ai, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Anthropic:https://weworkremotely.com/remote-jobs/anthropic-product-manager-public-sector",
+   "source": "wwr",
+   "company": "Anthropic",
+   "title": "Product Manager, Public Sector",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-product-manager-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote-Friendly (Travel-Required) | Washington, DC About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI system",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, ios, go-to-market",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 7+ yrs experience",
+    "Highly competitive employer; usually hires senior PMs"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Coinbase:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-fp-a",
+   "source": "wwr",
+   "company": "Coinbase",
+   "title": "Product Manager II, FP&A",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-fp-a?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complace",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Entry/mid-level title",
+    "Skills: roadmap, generative ai, cross-functional, api",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Coinbase:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-defi-borrow",
+   "source": "wwr",
+   "company": "Coinbase",
+   "title": "Product Manager II, DeFi Borrow",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-defi-borrow?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complace",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Entry/mid-level title",
+    "Skills: roadmap, generative ai, cross-functional, mobile",
+    "Domain: health, ai, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Reveleer:https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence",
+   "source": "wwr",
+   "company": "Reveleer",
+   "title": "Senior Product Manager- Clinical Intelligence",
+   "location": "Remote USA Only",
+   "url": "https://weworkremotely.com/remote-jobs/reveleer-senior-product-manager-clinical-intelligence?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: United States Senior Product Manager, HIE, AI Suspecting, and Care Gap Management Remote Opportunity About Reveleer Reveleer delivers a unified platform spanning risk adjustment, quality improvement, clinical intelligence, and member management for health plans and provider organizations navigating the complexity of value-based care. Trusted by 80+ customer organizations nationwide, ",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: onboarding, activation, cross-functional, analytics",
+    "Domain: health",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Coinbase:https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-advanced-trading",
+   "source": "wwr",
+   "company": "Coinbase",
+   "title": "Product Manager II, Advanced Trading",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-product-manager-ii-advanced-trading?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complace",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Entry/mid-level title",
+    "Skills: roadmap, onboarding, generative ai, cross-functional, mobile",
+    "Domain: health, ai, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Coinbase:https://weworkremotely.com/remote-jobs/coinbase-payments-infrastructure-product-manager",
+   "source": "wwr",
+   "company": "Coinbase",
+   "title": "Payments Infrastructure Product Manager",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-payments-infrastructure-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complace",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, api",
+    "Domain: health",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Onit:https://weworkremotely.com/remote-jobs/onit-senior-product-manager",
+   "source": "wwr",
+   "company": "Onit",
+   "title": "Senior Product Manager",
+   "location": "Remote USA Only",
+   "url": "https://weworkremotely.com/remote-jobs/onit-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA About Onit: We're redefining the future of legal operations through the power of AI. Our cutting-edge platform streamlines enterprise legal management, matter management, spend management and contract lifecycle processes, transforming manual workflows into intelligent, automated solutions. We\u2019re a team of innovators using AI at the core to help legal departments become f",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, onboarding, prioritization, cross-functional, go-to-market",
+    "Domain: health",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 6+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Affirm:https://weworkremotely.com/remote-jobs/affirm-it-product-manager-1",
+   "source": "wwr",
+   "company": "Affirm",
+   "title": "IT Product Manager",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote US At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About IT The IT team enables Affirmers to work securely and efficiently. We manage internal devices, networks, and systems, ensuring employees can collaborate and perform at their best. Our team su",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, onboarding, usability, api",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Affirm:https://weworkremotely.com/remote-jobs/affirm-it-product-manager",
+   "source": "wwr",
+   "company": "Affirm",
+   "title": "IT Product Manager",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/affirm-it-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote Canada At Affirm, we exist for the moments that matter\u2014giving people a clear, predictable way to pay over time, with no hidden fees, no surprises, and no tradeoffs on what matters most. About IT The IT team enables Affirmers to work securely and efficiently. We manage internal devices, networks, and systems, ensuring employees can collaborate and perform at their best. Our tea",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, onboarding, usability, api",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Instacart:https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-ads-quality-1",
+   "source": "wwr",
+   "company": "Instacart",
+   "title": "Principal Product Manager, Ads Quality",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-ads-quality-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Canada - Remote (ON, AB, BC, or NS Only) We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our co",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: user research, experimentation",
+    "Domain: ai, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Instacart:https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-ads-quality",
+   "source": "wwr",
+   "company": "Instacart",
+   "title": "Principal Product Manager, Ads Quality",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/instacart-principal-product-manager-ads-quality?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work t",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: user research, experimentation",
+    "Domain: ai, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Clover Health:https://weworkremotely.com/remote-jobs/clover-health-staff-product-manager-longitudinal-patient-record",
+   "source": "wwr",
+   "company": "Clover Health",
+   "title": "Staff Product Manager, Longitudinal Patient Record",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/clover-health-staff-product-manager-longitudinal-patient-record?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA At Counterpart Health, we are transforming healthcare and improving patient care with our innovative primary care tool, Counterpart Assistant. By supporting Primary Care Physicians (PCPs), we deliver improved outcomes at lower cost through early diagnosis and longitudinal care management of chronic conditions. We're hiring a Staff Product Manager to own the longitudinal ",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, cross-functional",
+    "Domain: health, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 8+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Sumo Logic:https://weworkremotely.com/remote-jobs/sumo-logic-principal-product-manager",
+   "source": "wwr",
+   "company": "Sumo Logic",
+   "title": "Principal Product Manager",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/sumo-logic-principal-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote USA Principal Product Manager, Security Agents This role sits at the center of Sumo Logic's agentic AI strategy. It owns strategy, roadmap and execution for the security agents in Sumo Logic DojoAI, the agents that triage, investigate and help resolve threats on Cloud SIEM and log analytics. You will define what our agents know, what they can do and how far they act on their o",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, llm, ai/ml, analytics, prompt",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 10+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Fivetran :https://weworkremotely.com/remote-jobs/fivetran-staff-product-manager-databases",
+   "source": "wwr",
+   "company": "Fivetran ",
+   "title": "Staff Product Manager, Databases",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/fivetran-staff-product-manager-databases?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote, Any, United States, AMER From Fivetran\u2019s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or maintenance required. We\u2019re proud that more organizations continue to leverage our technology every day to be",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, prioritization, cross-functional, analytics",
+    "Domain: health",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Maven Clinic:https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager-growth",
+   "source": "wwr",
+   "company": "Maven Clinic",
+   "title": "Senior Product Manager, Growth",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/maven-clinic-senior-product-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: New York, NY; Remote, US (Hub cities) Maven Clinic is the world's largest virtual clinic for women and families on a mission to make healthcare work for all of us. Through Maven Enterprise, the company partners with more than 2,300 employers and health plans to provide end-to-end women's and family health programs spanning fertility and family building, maternity and newborn care, pa",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, llm, experimentation, cross-functional, api",
+    "Domain: health, ai, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience",
+    "Senior-sounding language"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Rubrik Job Board:https://weworkremotely.com/remote-jobs/rubrik-job-board-staff-product-manager-databases",
+   "source": "wwr",
+   "company": "Rubrik Job Board",
+   "title": "Staff Product Manager, Databases",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-staff-product-manager-databases?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: US - Remote Staff Product Manager, Databases Location: US - Remote About Us Rubrik (NYSE: RBRK) is the Security and AI Operations Company, delivering one platform built at the intersection of data, identity, and AI. The platform enables agentic cyber resilience and trusted AI operations for enterprises worldwide, built to recover before disruption strikes and stay a step ahead, so se",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap",
+    "Domain: health",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 8+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:BeyondTrust:https://weworkremotely.com/remote-jobs/beyondtrust-sr-product-manager",
+   "source": "wwr",
+   "company": "BeyondTrust",
+   "title": "Sr Product Manager",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/beyondtrust-sr-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote Canada | Remote United States BeyondTrust is a place where you can bring your purpose to life through the work that you do, creating a safer world through our cyber security SaaS portfolio. Our culture of flexibility, trust, and continual learning means you will be recognized for your growth, and for the impact you make on our success. You will be surrounded by people who chal",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, llm, engagement, ios, api",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience",
+    "Senior-sounding language"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Coinbase:https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-customer-engagement-experience",
+   "source": "wwr",
+   "company": "Coinbase",
+   "title": "Group Product Manager, Customer Engagement & Experience",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-customer-engagement-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complace",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, llm, generative ai, prioritization, retention",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 10+ yrs experience",
+    "Senior-sounding language"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:OKX:https://weworkremotely.com/remote-jobs/okx-principal-product-manager-simple-trading-growth-retention",
+   "source": "wwr",
+   "company": "OKX",
+   "title": "Principal Product Manager - Simple Trading, Growth & Retention",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/okx-principal-product-manager-simple-trading-growth-retention?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote Roles - EMEA; Sliema, Malta Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions see",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: onboarding, activation, retention, engagement, experimentation",
+    "Domain: health, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Coinbase:https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-ai-foundations",
+   "source": "wwr",
+   "company": "Coinbase",
+   "title": "Group Product Manager, AI Foundations",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-ai-foundations?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complace",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, llm, generative ai, ai/ml, cross-functional",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 10+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Upstart:https://weworkremotely.com/remote-jobs/upstart-principal-product-manager-growth",
+   "source": "wwr",
+   "company": "Upstart",
+   "title": "Principal Product Manager, Growth",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/upstart-principal-product-manager-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: United States | Remote About Upstart At Upstart, we\u2019re united by a mission that matters: to radically reduce the cost and complexity of borrowing for all Americans. Every day, we bring creativity, experimentation, and advanced AI to reshape access to credit, helping millions move forward financially with clarity and confidence. As the leading AI lending marketplace, we partner with b",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: a/b test, experimentation, cross-functional, analytics, mobile",
+    "Domain: consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 8+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:6sense:https://weworkremotely.com/remote-jobs/6sense-sr-product-manager",
+   "source": "wwr",
+   "company": "6sense",
+   "title": "Sr. Product Manager",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/6sense-sr-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: United States, Remote Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay Curious, Do The Right Thing, Own the Ou",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, usability, activation, retention, engagement",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 6+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Smartsheet:https://weworkremotely.com/remote-jobs/smartsheet-senior-product-manager-i-remote-eligible",
+   "source": "wwr",
+   "company": "Smartsheet",
+   "title": "Senior Product Manager I (Remote Eligible)",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/smartsheet-senior-product-manager-i-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: -REMOTE, USA- For over 20 years, Smartsheet has empowered teams to manage work seamlessly and scale solutions smarter. Now, in our most ambitious chapter yet, we are uniting human teams with AI agents. By orchestrating the work agents do best, automating manual tasks and uncovering insights at scale, we create the space for people to focus on what truly matters: judgment, creativity,",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: user research, roadmap, experimentation, analytics, go-to-market",
+    "Domain: consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 20+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Oportun:https://weworkremotely.com/remote-jobs/oportun-senior-product-manager-r14206",
+   "source": "wwr",
+   "company": "Oportun",
+   "title": "Senior Product Manager (R14206)",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/oportun-senior-product-manager-r14206?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - India Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future. Since inception, Oportun has provided more than $22.7 billion in responsible and affordable",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, engagement, experimentation, cross-functional, ios",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:MetaMask:https://weworkremotely.com/remote-jobs/metamask-senior-product-manager-universal-kyc-metamask-passport",
+   "source": "wwr",
+   "company": "MetaMask",
+   "title": "Senior Product Manager \u2013 Universal KYC (MetaMask Passport)",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/metamask-senior-product-manager-universal-kyc-metamask-passport?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: EMEA - Remote, UNITED STATES - Remote Please note that we are unable to consider applications from candidates based in France, Italy, or Germany for this role. Money is moving onto the internet, and the shift has a name: Open Money. This is money that is open, portable, agentic, and owned by you. MetaMask spent the last ten years building it; with 100M+ downloads, users in ~190 count",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, onboarding, cross-functional, api",
+    "Domain: health",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 10+ yrs experience",
+    "Senior-sounding language"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Wrike:https://weworkremotely.com/remote-jobs/wrike-senior-product-manager-ai-platform-ecosystem-1",
+   "source": "wwr",
+   "company": "Wrike",
+   "title": "Senior Product Manager, AI Platform & Ecosystem",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/wrike-senior-product-manager-ai-platform-ecosystem-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Cyprus - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work. Wrike is our people, not a place. As a distributed team, we own our gr",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Wrike:https://weworkremotely.com/remote-jobs/wrike-senior-product-manager-ai-platform-ecosystem",
+   "source": "wwr",
+   "company": "Wrike",
+   "title": "Senior Product Manager, AI Platform & Ecosystem",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/wrike-senior-product-manager-ai-platform-ecosystem?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Czech Republic - Remote Wrike is the most powerful work management platform. Built for teams and organizations looking to collaborate, create, and exceed every day, Wrike brings everyone and all work into a single place to remove complexity, increase productivity, and free people up to focus on their most purposeful work. Wrike is our people, not a place. As a distributed team, we ow",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Premier Global Links LLC:https://weworkremotely.com/remote-jobs/premier-global-links-llc-senior-technical-product-manager",
+   "source": "wwr",
+   "company": "Premier Global Links LLC",
+   "title": "Senior Technical Product Manager",
+   "location": "Remote USA Only",
+   "url": "https://weworkremotely.com/remote-jobs/premier-global-links-llc-senior-technical-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Denver, Colorado, United States URL: https://premierglinks.com About the Opportunity Premier Global Links LLC is seeking an experienced Senior Technical Product Manager to join an innovative AI-powered financial technology company transforming the mortgage lending industry. This is a hands-on individual contributor role for a technically strong product leader who can take products fr",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, llm, 0-to-1, api",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Reddit:https://weworkremotely.com/remote-jobs/reddit-staff-product-manager-agentic-ads-buying",
+   "source": "wwr",
+   "company": "Reddit",
+   "title": "Staff Product Manager, Agentic Ads Buying",
+   "location": "Remote USA Only",
+   "url": "https://weworkremotely.com/remote-jobs/reddit-staff-product-manager-agentic-ads-buying?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - United States Reddit is a community of communities. It\u2019s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit is one of the",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, generative ai, experimentation, cross-functional, api",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 6+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:ZoomInfo Technologies LLC:https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-manager-person-data",
+   "source": "wwr",
+   "company": "ZoomInfo Technologies LLC",
+   "title": "Principal Product Manager, Person Data",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-manager-person-data?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Bethesda, Maryland, United States; Remote; Vancouver, Washington, United States; Waltham, Massachusetts, United States ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You\u2019ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that bac",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: roadmap, llm, go-to-market",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 8+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:ProArch:https://weworkremotely.com/remote-jobs/proarch-ba-technical-product-manager",
+   "source": "wwr",
+   "company": "ProArch",
+   "title": "BA/Technical Product Manager",
+   "location": "Remote USA Only",
+   "url": "https://weworkremotely.com/remote-jobs/proarch-ba-technical-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: United States URL: https://jobs.workable.com/company/u8TybTAE2YbYgRVFYov9t4/jobs-at-proarch Partner Discovery & Requirements Analysis Lead and document working sessions with clinical, finance, operations, product, and technical stakeholders to understand existing workflows, business rules, data requirements, and operational processes. Translate manual and system-supported workflows i",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Mid-level title",
+    "Skills: prioritization, cross-functional, api",
+    "Domain: health",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 8+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Customer.io:https://weworkremotely.com/remote-jobs/customer-io-senior-product-manager-workflows",
+   "source": "wwr",
+   "company": "Customer.io",
+   "title": "Senior Product Manager, Workflows",
+   "location": "Remote North America Only",
+   "url": "https://weworkremotely.com/remote-jobs/customer-io-senior-product-manager-workflows?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Hidalgo del Parral, Chihuahua, Mexico URL: https://customer.io About Customer.io Over 9,000 companies \u2014 from scrappy startups to global brands \u2014 use our platform to send billions of emails, push notifications, in-app messages, and SMS every day. Customer.io powers automated communication that people actually want to receive. We help teams send smarter, more relevant messages using re",
+   "posted": "",
+   "score": 45,
+   "why": [
+    "Skills: user research, roadmap, retention, engagement, experimentation",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience",
+    "Senior-sounding language"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "greenhouse:duolingo:8973067002",
+   "source": "greenhouse",
+   "company": "duolingo",
+   "title": "Staff Product Manager, Conversational AI",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8973067002?gh_jid=8973067002",
+   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
+   "posted": "2026-12-04",
+   "score": 44,
+   "why": [
+    "Skills: roadmap",
+    "Domain: health, consumer",
+    "Local/hybrid (Philly area)"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "remoteok:ClickHouse:1138599",
+   "source": "remoteok",
+   "company": "ClickHouse",
+   "title": "Principal Product Manager - ClickStack",
+   "location": "Remote US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-product-manager-clickstack-clickhouse-1138599",
+   "description": "ClickHouse is looking for a Principal Product Manager to join the ClickStack team and own major parts of the product end to end. This is a hands-on product role. You\u00e2\u0080\u0099ll work directly with customers, use and instrument the product yourself, develop a deep understanding of the underlying systems, and turn that understanding into a shipped product. Initial focus areas are likely to include ClickSta",
+   "posted": "2026-12-05",
+   "score": 44,
+   "why": [
+    "Skills: onboarding, api",
+    "Domain: health",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Lithic:https://weworkremotely.com/remote-jobs/lithic-staff-product-manager-privacy",
+   "source": "wwr",
+   "company": "Lithic",
+   "title": "Staff Product Manager, Privacy",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/lithic-staff-product-manager-privacy?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments. Our infrastructure powers card programs for 100+ innovative clients, from fintechs reimagining credit and digital banking to platforms transforming disbursements and spend management. Companies like Mercury, Flex, and Novo rely on Lithic's develop",
+   "posted": "",
+   "score": 44,
+   "why": [
+    "Skills: roadmap, cross-functional, api",
+    "Domain: consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Coinbase:https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-money-movement",
+   "source": "wwr",
+   "company": "Coinbase",
+   "title": "Group Product Manager, Money Movement",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/coinbase-group-product-manager-money-movement?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Ready to do the most impactful work of your career? Coinbase is building the future of finance for people, institutions and their agents, with one place to trade crypto, equities, derivatives and prediction markets, use stablecoins, and connect AI agents with clear controls. The bar is high and the pace is intense, and we like it that way. This isn\u2019t a place for complace",
+   "posted": "",
+   "score": 42,
+   "why": [
+    "Skills: generative ai",
+    "Domain: health, ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 10+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:TRM Labs:https://weworkremotely.com/remote-jobs/trm-labs-lead-product-manager",
+   "source": "wwr",
+   "company": "TRM Labs",
+   "title": "Lead Product Manager",
+   "location": "Remote USA Only",
+   "url": "https://weworkremotely.com/remote-jobs/trm-labs-lead-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: United States Build a Safer World. TRM Labs provides AI-powered intelligence solutions that help public and private sector agencies investigate and disrupt crime. TRM's platforms enable investigators to trace illicit activity, build cases, and construct operating pictures of threat networks. Leading agencies and businesses worldwide rely on TRM to make the world safer and more secure",
+   "posted": "",
+   "score": 42,
+   "why": [
+    "Skills: cross-functional, ios, api",
+    "Domain: ai",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "remoteok:EULER:1138626",
+   "source": "remoteok",
+   "company": "EULER",
+   "title": "Product Manager",
+   "location": "Remote Worldwide",
+   "url": "https://remoteOK.com/remote-jobs/remote-product-manager-euler-1138626",
+   "description": "Product Manager Location: Remote (Must accommodate U.S. working hours) About Us Partnerships are the future of go-to-market. They drive 30-50% of company revenue, yet most partner teams are stuck with spreadsheets, email chains, and outdated CRMs - tools never built for partnerships at scale. The result? Wasted time, lost deals, and inefficiencies that kill growth. EULER is the AI-native PRM for m",
+   "posted": "2026-12-05",
+   "score": 40,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, go-to-market",
+    "Remote"
+   ],
+   "flags": [],
    "first_seen": "2026-12-08"
   },
   {
@@ -385,11 +1562,10 @@
    "url": "https://jobs.ashbyhq.com/ramp/a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
    "description": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and hig",
    "posted": "2026-11-12",
-   "score": 45,
+   "score": 38,
    "why": [
     "Mid-level title",
     "Skills: roadmap",
-    "Domain: health, accessibility",
     "Remote"
    ],
    "flags": [
@@ -406,11 +1582,10 @@
    "url": "https://jobs.ashbyhq.com/linear/b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
    "description": "At Linear, we're building the product development system for teams and agents. AI is fundamentally changing how software gets built, and we\u2019re shaping the tools this new era requires. Founded in 2019, Linear has become the platform of choice for more than 50,000 companies (including OpenAI, Coinbase, and Ramp) to plan, build, and ship their products. Today, our team is distributed across North Ame",
    "posted": "2026-01-21",
-   "score": 45,
+   "score": 38,
    "why": [
     "Mid-level title",
     "Skills: ios, api",
-    "Domain: accessibility",
     "Remote"
    ],
    "flags": [
@@ -439,6 +1614,26 @@
    "first_seen": "2026-12-08"
   },
   {
+   "key": "wwr:Instacart:https://weworkremotely.com/remote-jobs/instacart-product-manager-ad-formats",
+   "source": "wwr",
+   "company": "Instacart",
+   "title": "Product Manager, Ad Formats",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/instacart-product-manager-ad-formats?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: United States - Remote We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied needs of our community. We work t",
+   "posted": "",
+   "score": 37,
+   "why": [
+    "Mid-level title",
+    "Skills: cross-functional, zero to one, api",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 4+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
    "key": "lever:spotify:e7b01c1e-4246-4f31-83ea-9219c8b22c83",
    "source": "lever",
    "company": "spotify",
@@ -455,6 +1650,326 @@
    ],
    "flags": [
     "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Tailscale:https://weworkremotely.com/remote-jobs/tailscale-product-manager-networking-features",
+   "source": "wwr",
+   "company": "Tailscale",
+   "title": "Product Manager, Networking Features",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/tailscale-product-manager-networking-features?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote (Canada) Thank you for considering Tailscale. If this job description resonates with you, please apply. Frequently cited statistics show that people who identify with historically marginalized groups are likely to apply to jobs only if they meet 100% of the qualifications. We encourage you to help us break that statistic! About Tailscale Tailscale is making safe connection eff",
+   "posted": "",
+   "score": 36,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, api",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 7+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "ashby:openai:89959eee-bd3a-4564-9c47-e4771c6c1e0f",
+   "source": "ashby",
+   "company": "openai",
+   "title": "Product Manager, ChatGPT Business Growth",
+   "location": "San Francisco Remote",
+   "url": "https://jobs.ashbyhq.com/openai/89959eee-bd3a-4564-9c47-e4771c6c1e0f",
+   "description": "About the Team The ChatGPT Business Growth team helps businesses discover ChatGPT, bring their teams on board, and make AI part of their everyday work. We build experiences that help owners, admins, and members get lasting value from ChatGPT, from creating a Business workspace to sharing useful work, building habits, and expanding adoption across a team. About the Role We\u2019re looking for an experie",
+   "posted": "2026-11-19",
+   "score": 34,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, activation, retention, experimentation, go-to-market",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 6+ yrs experience",
+    "Highly competitive employer; usually hires senior PMs"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Zscaler:https://weworkremotely.com/remote-jobs/zscaler-principal-product-manager",
+   "source": "wwr",
+   "company": "Zscaler",
+   "title": "Principal Product Manager",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/zscaler-principal-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - USA Zscaler (NASDAQ: ZS) accelerates digital transformation so customers can be more agile, efficient, resilient, and secure. The Zscaler Zero Trust Exchange platform protects thousands of customers from cyberattacks and data loss by securely connecting users, devices, and applications in any location. Distributed across 200+ public data centers globally and thousands of pri",
+   "posted": "",
+   "score": 32,
+   "why": [
+    "Skills: roadmap, engagement, ai/ml, cross-functional, analytics",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 8+ yrs experience",
+    "Senior-sounding language"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:OKX:https://weworkremotely.com/remote-jobs/okx-principal-product-manager-professional-trading-tools-experience",
+   "source": "wwr",
+   "company": "OKX",
+   "title": "Principal Product Manager - Professional Trading Tools & Experience",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/okx-principal-product-manager-professional-trading-tools-experience?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote Roles - EMEA; Sliema, Malta Who We Are At OKX, we believe that the future will be reshaped by crypto, and ultimately contribute to every individual's freedom. OKX is a leading crypto exchange, and the developer of OKX Wallet, giving millions access to crypto trading and decentralized crypto applications (dApps). OKX is also a trusted brand by hundreds of large institutions see",
+   "posted": "",
+   "score": 32,
+   "why": [
+    "Skills: user research, roadmap, usability, cross-functional, api",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Pinterest:https://weworkremotely.com/remote-jobs/pinterest-sr-product-manager-ads-quality-delivery",
+   "source": "wwr",
+   "company": "Pinterest",
+   "title": "Sr. Product Manager, Ads Quality Delivery",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-sr-product-manager-ads-quality-delivery?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Palo Alto, CA, US; Seattle, WA, US; Remote, CA, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discover a ",
+   "posted": "",
+   "score": 31,
+   "why": [
+    "Skills: roadmap, experimentation, analytics, api, go-to-market",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 4+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Fivetran :https://weworkremotely.com/remote-jobs/fivetran-senior-product-manager-orchestration",
+   "source": "wwr",
+   "company": "Fivetran ",
+   "title": "Senior Product Manager, Orchestration",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/fivetran-senior-product-manager-orchestration?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Oakland, California, United States; Remote, Colorado, United States, AMER; USA - Austin (dbt); USA - New York; USA - Philadelphia (dbt) From Fivetran\u2019s founding until now, our mission has remained the same: to make access to data as simple and reliable as electricity. With Fivetran, customer data arrives in their warehouses, canonical and ready to query, with no engineering or mainte",
+   "posted": "",
+   "score": 30,
+   "why": [
+    "Skills: roadmap, cross-functional, analytics, api",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Bitwarden:https://weworkremotely.com/remote-jobs/bitwarden-senior-product-manager-platform",
+   "source": "wwr",
+   "company": "Bitwarden",
+   "title": "Senior Product Manager - Platform",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/bitwarden-senior-product-manager-platform?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote Senior Product Manager - Platform Bitwarden empowers enterprises, developers, and individuals to securely store and share sensitive data. With a transparent, open-source approach to password management, secrets management, and passwordless and passkey innovations, Bitwarden makes it easy for users to extend robust security practices across all online activities. Founded in 201",
+   "posted": "",
+   "score": 30,
+   "why": [
+    "Skills: roadmap, prioritization, cross-functional, api",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 4+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "ashby:openai:efae0a22-24d6-4562-834c-1110c5e7677b",
+   "source": "ashby",
+   "company": "openai",
+   "title": "Product Manager, Frontier Risks Safety",
+   "location": "San Francisco Remote",
+   "url": "https://jobs.ashbyhq.com/openai/efae0a22-24d6-4562-834c-1110c5e7677b",
+   "description": "About the Team The Frontier Risks Safety team sets out safety requirements and executes planning for frontier model launches, including biological and cyber risks and government models. We work across research, engineering, and policy to assess risks, define and validate safeguards, and drive safety readiness throughout the model development and deployment process. We also help shape frontier trus",
+   "posted": "2026-11-19",
+   "score": 29,
+   "why": [
+    "Mid-level title",
+    "Skills: roadmap, ios",
+    "Remote"
+   ],
+   "flags": [
+    "Asks 5+ yrs experience",
+    "Highly competitive employer; usually hires senior PMs"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Yubico Inc.:https://weworkremotely.com/remote-jobs/yubico-inc-senior-product-manager",
+   "source": "wwr",
+   "company": "Yubico Inc.",
+   "title": "Senior Product Manager",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/yubico-inc-senior-product-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote US (EST), Germany, London Meet Yubico Yubico is a global leader in identity security and creator of the YubiKey, the original hardware-backed passkey. We are publicly traded on Nasdaq Stockholm; our global footprint includes headquarters in Stockholm, Sweden, Silicon Valley, California; and Singapore. Why Join Our Mission? At Yubico, we are guided by a shared belief that your ",
+   "posted": "",
+   "score": 28,
+   "why": [
+    "Skills: roadmap, cross-functional, api, mobile",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 10+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Mercury:https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-fraud",
+   "source": "wwr",
+   "company": "Mercury",
+   "title": "Senior Product Manager - Fraud",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-fraud?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States Holds. Limits. Locks. Closures. The judicious use of these tools is designed to protect good customers. But if wielded maladroitly, good customers get entangled in unnecessary friction, burden our operations teams, and may become detractors and churn. At Mercury, we believe banking* should be empo",
+   "posted": "",
+   "score": 27,
+   "why": [
+    "Skills: roadmap, retention, cross-functional, analytics",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Rubrik Job Board:https://weworkremotely.com/remote-jobs/rubrik-job-board-staff-platform-product-manager-platform-cloud-security",
+   "source": "wwr",
+   "company": "Rubrik Job Board",
+   "title": "Staff Platform Product Manager, Platform & Cloud Security",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/rubrik-job-board-staff-platform-product-manager-platform-cloud-security?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: Remote - Washington DC Staff Platform Product Manager, Cloud Security Architecture Location: Remote, USA The Staff Product Manager for Cloud Security Architecture is a strategic role responsible for ensuring that Rubrik's cloud product offerings meet enterprise expectations for security and are secured from cyber-attacks. This technical role combines deep security expertise with stro",
+   "posted": "",
+   "score": 26,
+   "why": [
+    "Skills: roadmap, prioritization, cross-functional, api",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "greenhouse:duolingo:8932477002",
+   "source": "greenhouse",
+   "company": "duolingo",
+   "title": "Staff Product Manager, Core App Experience",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8932477002?gh_jid=8932477002",
+   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
+   "posted": "2026-11-05",
+   "score": 25,
+   "why": [
+    "Skills: roadmap, mobile",
+    "Local/hybrid (Philly area)"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Pinterest:https://weworkremotely.com/remote-jobs/pinterest-senior-product-manager-deceptive-content",
+   "source": "wwr",
+   "company": "Pinterest",
+   "title": "Senior Product Manager, Deceptive Content",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-senior-product-manager-deceptive-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: San Francisco, CA, US; Seattle, WA, US; Remote, CA, US About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime. At Pinterest, we\u2019re on a mission to bring everyone the inspiration to create a life they love, and that starts with the people behind the product. Discove",
+   "posted": "",
+   "score": 24,
+   "why": [
+    "Skills: roadmap, cross-functional, analytics",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 5+ yrs experience"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "greenhouse:duolingo:8827944002",
+   "source": "greenhouse",
+   "company": "duolingo",
+   "title": "Staff Product Manager, Learning",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8827944002?gh_jid=8827944002",
+   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
+   "posted": "2026-12-07",
+   "score": 21,
+   "why": [
+    "Skills: cross-functional",
+    "Local/hybrid (Philly area)"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "ashby:openai:2893060b-3795-4780-b538-48bb7d52254b",
+   "source": "ashby",
+   "company": "openai",
+   "title": "Technical Product Manager, GRC Systems",
+   "location": "San Francisco Remote",
+   "url": "https://jobs.ashbyhq.com/openai/2893060b-3795-4780-b538-48bb7d52254b",
+   "description": "About the Team OpenAI's Governance, Risk, and Compliance team works within Security to connect obligations and customer commitments to effective controls and reliable evidence. We partner across the organization to make security easier to put into practice and easier to understand. About the Role We are hiring a Technical Product Manager to own the vision and build the systems behind GRC and Secur",
+   "posted": "2026-11-18",
+   "score": 21,
+   "why": [
+    "Mid-level title",
+    "Remote"
+   ],
+   "flags": [
+    "Highly competitive employer; usually hires senior PMs"
+   ],
+   "first_seen": "2026-12-08"
+  },
+  {
+   "key": "wwr:Mercury:https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-business-lending",
+   "source": "wwr",
+   "company": "Mercury",
+   "title": "Senior Product Manager - Business Lending",
+   "location": "Remote Anywhere in the World",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-manager-business-lending?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
+   "description": "Headquarters: San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States In the days after the 1906 earthquake and fire destroyed most of San Francisco, the city's banks stayed shut, their vaults too hot to open for weeks. Amadeo Giannini, who ran the small Bank of Italy, did the opposite. He set up a makeshift desk on the wharf, a plank laid across two barrels, and be",
+   "posted": "",
+   "score": 18,
+   "why": [
+    "Skills: roadmap, experimentation, api",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience",
+    "Senior-sounding language"
    ],
    "first_seen": "2026-12-08"
   }
