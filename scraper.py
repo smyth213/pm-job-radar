@@ -63,16 +63,34 @@ def location_fit(j):
     if remote and not NON_US.search(j["location"]): return 13, "Remote"
     return 0, None
 
+WORDS = {"two":2,"three":3,"four":4,"five":5,"six":6,"seven":7,"eight":8,"nine":9,"ten":10}
+
+def required_years(text):
+    """Highest 'minimum years' mentioned, e.g. '5-7 years' -> 5, 'at least seven years' -> 7."""
+    ys = [int(m) for m in re.findall(r"(\d{1,2})\s*(?:\+|-|–|to)?\s*(?:\d{1,2}\s*)?\+?\s*(?:years|yrs)", text)]
+    ys += [WORDS[m] for m in re.findall(r"\b(two|three|four|five|six|seven|eight|nine|ten)\+?\s*(?:years|yrs)", text)]
+    return max([y for y in ys if y <= 20], default=0)
+
+SENIOR = re.compile(r"\b(senior|sr\.?|lead|staff|principal|director|vp|vice president|head of|group|chief|iii|iv|manager,? product ii+)\b", re.I)
+ENTRY = re.compile(r"\b(associate|junior|apm|entry|product manager,? i|product manager i\b|product manager ii\b)\b", re.I)
+
 def score(j):
     text = (j["title"] + " " + j["description"]).lower()
-    title = j["title"].lower()
-    why, flags = [], []
+    title = j["title"]
+    why, flags, cap = [], [], 99
     # Title / level (25)
-    pts = 15
-    if any(s in title for s in CFG["seniority"]["too_senior"]):
-        pts, _ = 3, flags.append("Senior-level title")
-    elif any(t in title for t in CFG["seniority"]["target"]):
-        pts = 25; why.append("Title matches your level")
+    if SENIOR.search(title):
+        pts, cap = 3, 45
+        flags.append("Senior-level title (too high for ~2 yrs PM)")
+    elif ENTRY.search(title):
+        pts = 25; why.append("Entry/mid-level title")
+    else:
+        pts = 20; why.append("Mid-level title")
+    # Required experience: you have ~2 yrs as a PM
+    yrs = required_years(text)
+    if yrs > CFG["seniority"]["max_years_ok"]:
+        flags.append(f"Asks {yrs}+ yrs experience")
+        cap = min(cap, 60 if yrs == CFG["seniority"]["max_years_ok"] + 1 else 45)
     # Skills (35)
     sk = CFG["skills"]
     hit = {k: w for k, w in sk.items() if k in text}
@@ -84,19 +102,13 @@ def score(j):
         n = sum(1 for w in d["words"] if w in text)
         if n: best.append((d["weight"], name))
     best.sort(reverse=True)
-    dom = (best[0][0] + (3 if len(best) > 1 else 0)) if best else 0
-    dom = min(dom, 25)
+    dom = min((best[0][0] + (3 if len(best) > 1 else 0)) if best else 0, 25)
     if best: why.append("Domain: " + ", ".join(n for _, n in best[:3]))
     # Location (15)
     lp, lw = location_fit(j)
     if lw: why.append(lw)
     total = pts + sk_pts + dom + lp
-    # Experience penalty
-    yrs = [int(m) for m in re.findall(r"(\d{1,2})\+?\s*(?:years|yrs)", text)]
-    if yrs and max(yrs) > CFG["seniority"]["max_years_ok"]:
-        total -= 12 if max(yrs) < 8 else 25
-        flags.append(f"Asks {max(yrs)}+ yrs")
-    return max(0, min(99, round(total))), why, flags, lp > 0
+    return max(0, min(cap, round(total))), why, flags, lp > 0
 
 def write_dashboard(payload):
     """Standalone dashboard.html with the data embedded, so it opens by double-click (no server needed)."""

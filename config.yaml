@@ -49,6 +49,6 @@ location:
   hybrid_ok: [philadelphia, king of prussia, conshohocken, wilmington, princeton, camden, pa, nj, new jersey, pennsylvania]
 
 seniority:
-  target: [associate product manager, product manager, senior product manager, product owner]
-  too_senior: [director, vp, vice president, head of, principal, staff, group product, chief]
-  max_years_ok: 5   # you have ~2 yrs PM + clinical/training background
+  # You have ~2 years as a Product Manager (plus 1 yr as product trainer). Roles asking for more than
+  # max_years_ok years are capped below the default 55% filter; "senior/lead/staff/director" titles too.
+  max_years_ok: 3
