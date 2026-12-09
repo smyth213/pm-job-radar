@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-08",
- "count": 18,
+ "updated": "2026-12-09",
+ "count": 17,
  "failed": [
   "boards-api.greenhouse.io/v1/boards/spring-health/jobs",
   "api.ashbyhq.com/posting-api/job-board/hippocratic-ai",
@@ -27,7 +27,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "ashby:openai:00fdad34-20a7-4e8c-9471-afba29ebcbc4",
@@ -49,7 +49,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "ashby:openai:05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d",
@@ -71,7 +71,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "greenhouse:anthropic:5393452008",
@@ -94,7 +94,29 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
+  },
+  {
+   "key": "greenhouse:oscar:8400961",
+   "source": "greenhouse",
+   "company": "oscar",
+   "title": "Staff Product Manager, Virtual Care",
+   "location": "San Francisco, California, United States",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8400961",
+   "description": "Hi, we're Oscar. We're hiring a Staff Product Manager, Virtual Care to join our Product team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. &nbsp; About the role: ",
+   "posted": "2026-12-01",
+   "score": 45,
+   "why": [
+    "Skills: user research, roadmap, prioritization",
+    "Domain: health, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience"
+   ],
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-09"
   },
   {
    "key": "ashby:openai:83f6d415-9462-4afc-a539-ca8d996e011a",
@@ -117,7 +139,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "greenhouse:duolingo:8747171002",
@@ -138,7 +160,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "greenhouse:duolingo:8962987002",
@@ -159,7 +181,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "ashby:openai:cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b",
@@ -182,7 +204,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "greenhouse:duolingo:8973067002",
@@ -203,7 +225,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "ashby:ramp:a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
@@ -224,7 +246,7 @@
     "Asks 5+ yrs experience"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "ashby:linear:b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
@@ -245,49 +267,7 @@
     "Asks 6+ yrs experience"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "key": "lever:spotify:ef3985d1-522e-4950-ba6e-af57dd93c788",
-   "source": "lever",
-   "company": "spotify",
-   "title": "Principal Product Manager - Format Foundations",
-   "location": "London Remote",
-   "url": "https://jobs.lever.co/spotify/ef3985d1-522e-4950-ba6e-af57dd93c788",
-   "description": "We design Spotify\u2019s consumer experience\u2014end to end, moment to moment, across every screen, platform, and partner integration. Our mission is to make listening and watching feel effortless, personal, and joyful for hundreds of millions of users around the world. That means turning complexity into clarity across hundreds of touchpoints. If it touches a consumer, we shape it. We bring deep insight in",
-   "posted": "",
-   "score": 37,
-   "why": [
-    "Skills: ios",
-    "Domain: consumer",
-    "Remote"
-   ],
-   "flags": [
-    "Senior-level title (too high for ~2 yrs PM)"
-   ],
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
-  },
-  {
-   "key": "lever:spotify:e7b01c1e-4246-4f31-83ea-9219c8b22c83",
-   "source": "lever",
-   "company": "spotify",
-   "title": "Senior Product Manager - Audiobooks Format Foundations",
-   "location": "London Remote",
-   "url": "https://jobs.lever.co/spotify/e7b01c1e-4246-4f31-83ea-9219c8b22c83",
-   "description": "We design Spotify\u2019s consumer experience - end to end, moment to moment, across every screen, platform, and partner integration. Our mission is to make listening feel effortless, personal, and joyful for billions of users around the world. That means turning complexity into clarity across hundreds of touchpoints\u2014from our mobile and desktop apps to the smart speakers, TVs, cars, and integrations whe",
-   "posted": "",
-   "score": 36,
-   "why": [
-    "Skills: mobile",
-    "Domain: consumer",
-    "Remote"
-   ],
-   "flags": [
-    "Senior-level title (too high for ~2 yrs PM)"
-   ],
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "ashby:openai:89959eee-bd3a-4564-9c47-e4771c6c1e0f",
@@ -309,7 +289,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "ashby:openai:efae0a22-24d6-4562-834c-1110c5e7677b",
@@ -331,7 +311,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "greenhouse:duolingo:8932477002",
@@ -351,7 +331,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "ashby:openai:2893060b-3795-4780-b538-48bb7d52254b",
@@ -371,7 +351,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   },
   {
    "key": "greenhouse:duolingo:8827944002",
@@ -391,7 +371,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-08"
+   "last_seen": "2026-12-09"
   }
  ]
 }
