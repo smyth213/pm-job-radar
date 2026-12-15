@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "count": 16,
+ "updated": "2026-12-15",
+ "count": 15,
  "failed": [
   "boards-api.greenhouse.io/v1/boards/spring-health/jobs",
   "api.ashbyhq.com/posting-api/job-board/hippocratic-ai",
@@ -27,7 +27,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "ashby:openai:00fdad34-20a7-4e8c-9471-afba29ebcbc4",
@@ -49,7 +49,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "ashby:openai:05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d",
@@ -71,7 +71,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "greenhouse:anthropic:5393452008",
@@ -94,7 +94,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "ashby:openai:83f6d415-9462-4afc-a539-ca8d996e011a",
@@ -117,7 +117,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "greenhouse:duolingo:8747171002",
@@ -138,7 +138,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "greenhouse:duolingo:8962987002",
@@ -159,7 +159,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "ashby:openai:cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b",
@@ -182,7 +182,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "greenhouse:duolingo:8973067002",
@@ -203,28 +203,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
-  },
-  {
-   "key": "ashby:ramp:a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
-   "source": "ashby",
-   "company": "ramp",
-   "title": "Product Manager | Bill Pay",
-   "location": "New York, NY (HQ) Remote",
-   "url": "https://jobs.ashbyhq.com/ramp/a84ae1e2-8c88-4e05-9cb6-fa3e11b55aeb",
-   "description": "ABOUT RAMP Ramp is building the smart infrastructure for finance teams, embedded in the transaction flow of every dollar a business spends. We automate how over $275B in annualized spend flows in and out of 85,000+ companies: authorizing payments, flagging risk, categorizing spend, and closing books. The problems are high-stakes, data-dense, and unforgiving. We hire people with high agency and hig",
-   "posted": "2026-11-12",
-   "score": 38,
-   "why": [
-    "Mid-level title",
-    "Skills: roadmap",
-    "Remote"
-   ],
-   "flags": [
-    "Asks 5+ yrs experience"
-   ],
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "ashby:linear:b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
@@ -245,7 +224,7 @@
     "Asks 6+ yrs experience"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "ashby:openai:89959eee-bd3a-4564-9c47-e4771c6c1e0f",
@@ -267,7 +246,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "ashby:openai:efae0a22-24d6-4562-834c-1110c5e7677b",
@@ -289,7 +268,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "greenhouse:duolingo:8932477002",
@@ -309,7 +288,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "ashby:openai:2893060b-3795-4780-b538-48bb7d52254b",
@@ -329,7 +308,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   },
   {
    "key": "greenhouse:duolingo:8827944002",
@@ -349,7 +328,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-14"
+   "last_seen": "2026-12-15"
   }
  ]
 }
