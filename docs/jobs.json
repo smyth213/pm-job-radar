@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "count": 15,
  "failed": [
   "boards-api.greenhouse.io/v1/boards/spring-health/jobs",
@@ -27,29 +27,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
-  },
-  {
-   "key": "ashby:openai:00fdad34-20a7-4e8c-9471-afba29ebcbc4",
-   "source": "ashby",
-   "company": "openai",
-   "title": "Product Manager, Ads Format",
-   "location": "San Francisco Remote",
-   "url": "https://jobs.ashbyhq.com/openai/00fdad34-20a7-4e8c-9471-afba29ebcbc4",
-   "description": "About the Team OpenAI\u2019s Ads team is building an advertising experience that helps people discover products and services while supporting broad access to powerful AI. We hold ads to the same high bar for usefulness as the consumer product itself: ads should serve people\u2019s goals, protect their privacy, and remain clearly separate from ChatGPT\u2019s independent answers. About the Role We\u2019re hiring a Prod",
-   "posted": "2026-12-02",
-   "score": 64,
-   "why": [
-    "Mid-level title",
-    "Skills: roadmap, generative ai, engagement, experimentation, cross-functional",
-    "Domain: ai, consumer",
-    "Remote"
-   ],
-   "flags": [
-    "Highly competitive employer; usually hires senior PMs"
-   ],
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "ashby:openai:05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d",
@@ -71,7 +49,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "greenhouse:anthropic:5393452008",
@@ -94,7 +72,29 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
+  },
+  {
+   "key": "greenhouse:oscar:8400961",
+   "source": "greenhouse",
+   "company": "oscar",
+   "title": "Staff Product Manager, Virtual Care",
+   "location": "San Francisco, California, United States",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8400961",
+   "description": "Hi, we're Oscar. We're hiring a Staff Product Manager, Virtual Care to join our Product team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. &nbsp; About the role: ",
+   "posted": "2026-12-01",
+   "score": 45,
+   "why": [
+    "Skills: user research, roadmap, prioritization",
+    "Domain: health, consumer",
+    "Remote"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience"
+   ],
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-17"
   },
   {
    "key": "ashby:openai:83f6d415-9462-4afc-a539-ca8d996e011a",
@@ -117,7 +117,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "greenhouse:duolingo:8747171002",
@@ -138,7 +138,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "greenhouse:duolingo:8962987002",
@@ -159,7 +159,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "ashby:openai:cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b",
@@ -182,7 +182,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "greenhouse:duolingo:8973067002",
@@ -203,7 +203,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "ashby:linear:b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
@@ -224,7 +224,7 @@
     "Asks 6+ yrs experience"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "ashby:openai:89959eee-bd3a-4564-9c47-e4771c6c1e0f",
@@ -246,7 +246,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "ashby:openai:efae0a22-24d6-4562-834c-1110c5e7677b",
@@ -268,7 +268,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "greenhouse:duolingo:8932477002",
@@ -288,7 +288,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "ashby:openai:2893060b-3795-4780-b538-48bb7d52254b",
@@ -308,7 +308,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   },
   {
    "key": "greenhouse:duolingo:8827944002",
@@ -328,7 +328,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-16"
+   "last_seen": "2026-12-17"
   }
  ]
 }
