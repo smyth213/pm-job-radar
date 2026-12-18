@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17",
- "count": 15,
+ "updated": "2026-12-18",
+ "count": 14,
  "failed": [
   "boards-api.greenhouse.io/v1/boards/spring-health/jobs",
   "api.ashbyhq.com/posting-api/job-board/hippocratic-ai",
@@ -27,7 +27,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "ashby:openai:05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d",
@@ -49,7 +49,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "greenhouse:anthropic:5393452008",
@@ -72,29 +72,49 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
-   "key": "greenhouse:oscar:8400961",
+   "key": "greenhouse:duolingo:8747171002",
    "source": "greenhouse",
-   "company": "oscar",
-   "title": "Staff Product Manager, Virtual Care",
-   "location": "San Francisco, California, United States",
-   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8400961",
-   "description": "Hi, we're Oscar. We're hiring a Staff Product Manager, Virtual Care to join our Product team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. &nbsp; About the role: ",
-   "posted": "2026-12-01",
+   "company": "duolingo",
+   "title": "Senior Product Manager, Growth",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8747171002?gh_jid=8747171002",
+   "description": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We\u2019re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what ",
+   "posted": "2026-12-11",
    "score": 45,
    "why": [
-    "Skills: user research, roadmap, prioritization",
-    "Domain: health, consumer",
-    "Remote"
+    "Skills: roadmap, prioritization, retention, engagement, experimentation",
+    "Domain: consumer",
+    "Local/hybrid (Philly area)"
    ],
    "flags": [
-    "Senior-level title (too high for ~2 yrs PM)",
-    "Asks 7+ yrs experience"
+    "Senior-level title (too high for ~2 yrs PM)"
    ],
-   "first_seen": "2026-12-17",
-   "last_seen": "2026-12-17"
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-18"
+  },
+  {
+   "key": "greenhouse:duolingo:8962987002",
+   "source": "greenhouse",
+   "company": "duolingo",
+   "title": "Staff Product Manager, Growth ML",
+   "location": "New York, NY; Pittsburgh, PA",
+   "url": "https://careers.duolingo.com/jobs/8962987002?gh_jid=8962987002",
+   "description": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We\u2019re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what ",
+   "posted": "2026-12-11",
+   "score": 45,
+   "why": [
+    "Skills: cross-functional, mobile",
+    "Domain: ai, consumer",
+    "Local/hybrid (Philly area)"
+   ],
+   "flags": [
+    "Senior-level title (too high for ~2 yrs PM)"
+   ],
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-18"
   },
   {
    "key": "ashby:openai:83f6d415-9462-4afc-a539-ca8d996e011a",
@@ -117,49 +137,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "key": "greenhouse:duolingo:8747171002",
-   "source": "greenhouse",
-   "company": "duolingo",
-   "title": "Senior Product Manager, Growth",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8747171002?gh_jid=8747171002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
-   "posted": "2026-12-11",
-   "score": 45,
-   "why": [
-    "Skills: roadmap, prioritization, retention, engagement, experimentation",
-    "Domain: consumer",
-    "Local/hybrid (Philly area)"
-   ],
-   "flags": [
-    "Senior-level title (too high for ~2 yrs PM)"
-   ],
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
-  },
-  {
-   "key": "greenhouse:duolingo:8962987002",
-   "source": "greenhouse",
-   "company": "duolingo",
-   "title": "Staff Product Manager, Growth ML",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8962987002?gh_jid=8962987002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
-   "posted": "2026-12-11",
-   "score": 45,
-   "why": [
-    "Skills: cross-functional, mobile",
-    "Domain: ai, consumer",
-    "Local/hybrid (Philly area)"
-   ],
-   "flags": [
-    "Senior-level title (too high for ~2 yrs PM)"
-   ],
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "ashby:openai:cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b",
@@ -182,7 +160,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "greenhouse:duolingo:8973067002",
@@ -191,7 +169,7 @@
    "title": "Staff Product Manager, Conversational AI",
    "location": "New York, NY; Pittsburgh, PA",
    "url": "https://careers.duolingo.com/jobs/8973067002?gh_jid=8973067002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
+   "description": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We\u2019re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what ",
    "posted": "2026-12-11",
    "score": 44,
    "why": [
@@ -203,7 +181,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "ashby:linear:b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
@@ -224,7 +202,7 @@
     "Asks 6+ yrs experience"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "ashby:openai:89959eee-bd3a-4564-9c47-e4771c6c1e0f",
@@ -246,7 +224,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "ashby:openai:efae0a22-24d6-4562-834c-1110c5e7677b",
@@ -268,7 +246,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "greenhouse:duolingo:8932477002",
@@ -277,7 +255,7 @@
    "title": "Staff Product Manager, Core App Experience",
    "location": "New York, NY; Pittsburgh, PA",
    "url": "https://careers.duolingo.com/jobs/8932477002?gh_jid=8932477002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
+   "description": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We\u2019re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what ",
    "posted": "2026-12-11",
    "score": 25,
    "why": [
@@ -288,7 +266,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "ashby:openai:2893060b-3795-4780-b538-48bb7d52254b",
@@ -308,7 +286,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   },
   {
    "key": "greenhouse:duolingo:8827944002",
@@ -317,7 +295,7 @@
    "title": "Staff Product Manager, Learning",
    "location": "New York, NY; Pittsburgh, PA",
    "url": "https://careers.duolingo.com/jobs/8827944002?gh_jid=8827944002",
-   "description": "Our mission at Duolingo is to develop the best education in the world and make it universally available. It\u2019s a big mission, and even though we've made a lot of headway, we still have work to do \u2014 and that\u2019s where you come in! Our Product Managers (PMs) have ownership over product optimizations and features, from independently run experiments to major product decisions . Backed by strong analytica",
+   "description": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We\u2019re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what ",
    "posted": "2026-12-11",
    "score": 21,
    "why": [
@@ -328,7 +306,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-17"
+   "last_seen": "2026-12-18"
   }
  ]
 }
