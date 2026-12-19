@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "count": 14,
  "failed": [
   "boards-api.greenhouse.io/v1/boards/spring-health/jobs",
@@ -27,7 +27,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "ashby:openai:05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d",
@@ -49,7 +49,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "greenhouse:anthropic:5393452008",
@@ -59,7 +59,7 @@
    "location": "Remote-Friendly (Travel-Required) |  Washington, DC",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5393452008",
    "description": "About Anthropic Anthropic\u2019s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the role Governments do some of the most consequential w",
-   "posted": "2026-12-10",
+   "posted": "2026-12-18",
    "score": 45,
    "why": [
     "Mid-level title",
@@ -72,28 +72,29 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
-   "key": "greenhouse:duolingo:8747171002",
+   "key": "greenhouse:oscar:8400965",
    "source": "greenhouse",
-   "company": "duolingo",
-   "title": "Senior Product Manager, Growth",
-   "location": "New York, NY; Pittsburgh, PA",
-   "url": "https://careers.duolingo.com/jobs/8747171002?gh_jid=8747171002",
-   "description": "Duolingo is known for making learning fun - and for a green owl with a mind of his own. Behind it all is an ambitious mission: to develop the best education in the world and make it universally available. We\u2019re building learning experiences that are effective, fun and hard to put down. That means testing bold ideas, following the evidence, learning quickly and continually raising the bar for what ",
-   "posted": "2026-12-11",
+   "company": "oscar",
+   "title": "Staff Product Manager, Virtual Care",
+   "location": "Boston, Massachusetts, United States",
+   "url": "https://oscarhealth.com/careers/jobs?gh_jid=8400965",
+   "description": "Hi, we're Oscar. We're hiring a Staff Product Manager, Virtual Care to join our Product team. Oscar is the first health insurance company built around a full stack technology platform and a relentless focus on serving our members. We started Oscar in 2012 to create the kind of health insurance company we would want for ourselves\u2014one that behaves like a doctor in the family. &nbsp; About the role: ",
+   "posted": "2026-12-01",
    "score": 45,
    "why": [
-    "Skills: roadmap, prioritization, retention, engagement, experimentation",
-    "Domain: consumer",
-    "Local/hybrid (Philly area)"
+    "Skills: user research, roadmap, prioritization",
+    "Domain: health, consumer",
+    "Remote"
    ],
    "flags": [
-    "Senior-level title (too high for ~2 yrs PM)"
+    "Senior-level title (too high for ~2 yrs PM)",
+    "Asks 7+ yrs experience"
    ],
-   "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-19"
   },
   {
    "key": "greenhouse:duolingo:8962987002",
@@ -114,7 +115,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "ashby:openai:83f6d415-9462-4afc-a539-ca8d996e011a",
@@ -137,7 +138,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "ashby:openai:cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b",
@@ -160,7 +161,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "greenhouse:duolingo:8973067002",
@@ -181,7 +182,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "ashby:linear:b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
@@ -202,7 +203,7 @@
     "Asks 6+ yrs experience"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "ashby:openai:89959eee-bd3a-4564-9c47-e4771c6c1e0f",
@@ -224,7 +225,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "ashby:openai:efae0a22-24d6-4562-834c-1110c5e7677b",
@@ -246,7 +247,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "greenhouse:duolingo:8932477002",
@@ -266,7 +267,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "ashby:openai:2893060b-3795-4780-b538-48bb7d52254b",
@@ -286,7 +287,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   },
   {
    "key": "greenhouse:duolingo:8827944002",
@@ -306,7 +307,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-18"
+   "last_seen": "2026-12-19"
   }
  ]
 }
