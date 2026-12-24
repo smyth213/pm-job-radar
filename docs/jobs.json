@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "count": 13,
  "failed": [
   "boards-api.greenhouse.io/v1/boards/spring-health/jobs",
@@ -27,7 +27,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "ashby:openai:05a8cae8-81bd-4f7b-bc48-41ef1bd67e5d",
@@ -49,7 +49,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "greenhouse:anthropic:5393452008",
@@ -72,7 +72,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "greenhouse:duolingo:8962987002",
@@ -93,7 +93,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "ashby:openai:83f6d415-9462-4afc-a539-ca8d996e011a",
@@ -116,7 +116,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "ashby:openai:cc0d0d86-eb9d-44a0-a6a4-42bbb6066b4b",
@@ -139,7 +139,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "greenhouse:duolingo:8973067002",
@@ -160,7 +160,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "ashby:linear:b7669c4b-eeca-421d-ba9a-d90203f6fcb2",
@@ -181,7 +181,7 @@
     "Asks 6+ yrs experience"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "ashby:openai:89959eee-bd3a-4564-9c47-e4771c6c1e0f",
@@ -203,7 +203,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "ashby:openai:efae0a22-24d6-4562-834c-1110c5e7677b",
@@ -225,7 +225,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "greenhouse:duolingo:8932477002",
@@ -245,7 +245,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "ashby:openai:2893060b-3795-4780-b538-48bb7d52254b",
@@ -265,7 +265,7 @@
     "Highly competitive employer; usually hires senior PMs"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   },
   {
    "key": "greenhouse:duolingo:8827944002",
@@ -285,7 +285,7 @@
     "Senior-level title (too high for ~2 yrs PM)"
    ],
    "first_seen": "2026-12-08",
-   "last_seen": "2026-12-23"
+   "last_seen": "2026-12-24"
   }
  ]
 }
